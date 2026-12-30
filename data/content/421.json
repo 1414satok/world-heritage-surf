@@ -1,0 +1,35 @@
+{
+ "hook": "聖なる山は、首長が国に託して国立公園になった。",
+ "summary": "ニュージーランド北島の中央に、三つの火山が並んで立つ。トンガリロ、ナウルホエ、ルアペフの山々は、先住民マオリにとって祖先とつながる神聖な場所だ。いまも活動する火山が、荒々しい溶岩の大地と湖、草原をつくっている。\n\n1887年、マオリの首長テ・ヘウヘウ・トゥキノ4世は、三つの山の頂を国に託した。聖地が土地の売買に巻き込まれることを心配したとされる。国は寄贈と受け止めたが、後の公的な審判所は、共に守る申し出だったと判断した。この土地が核となり、この国で最初の国立公園が生まれた。トンガリロ山にはエメラルド色の湖があり、ナウルホエ山は、すそ野まで整った円すい形をしている。\n\n初めは自然の価値で登録されたが、1993年、人と土地の精神的な結びつきを認める「文化的景観」として、世界で最初に登録された。形のある建物がなくても、山そのものが文化の遺産になりうると示した場所である。",
+ "whyListed": "文化の面では、(vi)聖なる山々とマオリの人々との精神的な結びつきが評価された。自然の面では、(vii)火山と湖、草原が織りなす際立った景観、(viii)活動中の火山と活動を終えた火山が並び、火山の働きと地形の成り立ちを示す点が認められた。",
+ "keyFacts": [
+  "1990年に自然遺産として登録され、1993年に文化の価値も認められて複合遺産になった",
+  "登録基準は(vi)(vii)(viii)",
+  "1993年、「文化的景観」として世界で初めて登録された",
+  "ニュージーランドで最初の国立公園",
+  "トンガリロ、ナウルホエ、ルアペフの三つの火山がある"
+ ],
+ "related": [
+  {
+   "id": 447,
+   "reason": "オーストラリアの、先住民アナングの聖なる岩山。"
+  },
+  {
+   "id": 551,
+   "reason": "同じニュージーランドの南西にある、氷河とフィヨルドの大地。"
+  },
+  {
+   "id": 409,
+   "reason": "ハワイにある、先住民の信仰とも結びつく火山。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/421",
+  "https://nzhistory.govt.nz/tongariro-mountains-gifted-to-crown",
+  "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/about-tongariro-national-park/history-and-culture/",
+  "https://waitangitribunal.govt.nz/en/news/waitangi-tribunal-releases-its-report-on-tongariro-national-park-claims",
+  "https://en.wikipedia.org/wiki/Tongariro_National_Park",
+  "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%B3%E3%82%AC%E3%83%AA%E3%83%AD%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+ ],
+ "checked": true
+}

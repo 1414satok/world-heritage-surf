@@ -1,0 +1,35 @@
+{
+ "hook": "大人気の洞窟は、絵を守るために閉じられた。",
+ "summary": "フランス南西部の谷に、氷河期の人々が暮らし、絵を残した遺跡が集中している。ヴェゼール川の流域には、旧石器時代の遺跡が150以上、絵や彫刻のある洞窟が約30ある。世界遺産は、その中の15の遺跡からなる。\n\n1940年に見つかったラスコー洞窟では、約2万1000年前ともいわれる絵が、暗い岩肌を埋めている。馬、鹿、雄牛など、動物を中心に約600の絵がある。いちばん大きな雄牛は長さ5.6メートルに達する。岩の出っ張りや色の濃淡を生かし、走る群れの動きまで伝わる。ところが、見学者の息や光で壁に変化が起き、1963年に公開は取りやめになった。いまは近くの施設で、細かく再現した複製を見られる。カップ・ブランの岩陰では、壁から浮き出すように彫られた馬の列にも出会える。\n\n道具や住まい、墓の跡まで含めて見ると、絵の背後にいた人々の姿が見えてくる。文字が生まれるはるか前の暮らしと表現を、谷全体が伝えている。",
+ "whyListed": "基準(i)では、ラスコー洞窟の壁画や、カップ・ブランの馬の浮き彫り、ローセルのヴィーナスなどが、先史時代の芸術の傑作と認められた。基準(iii)では、谷で見つかった道具や作品が、はるか昔に消えた文明を伝える極めて貴重な証拠であり、人類の古い歴史を知るうえで特別な価値をもつ点が評価された。",
+ "keyFacts": [
+  "1979年に登録された、フランスの先史時代の遺跡群",
+  "登録基準は(i)と(iii)",
+  "ラスコー洞窟は1940年に見つかった",
+  "ラスコー洞窟は1963年から一般に公開されていない",
+  "ヴェゼール川の谷にある15の遺跡からなる"
+ ],
+ "related": [
+  {
+   "id": 310,
+   "reason": "スペイン北部にある、旧石器時代の洞窟美術。"
+  },
+  {
+   "id": 1426,
+   "reason": "同じフランスで、さらに古い時代の絵が残る洞窟。"
+  },
+  {
+   "id": 179,
+   "reason": "アルジェリアの砂漠に残る、先史時代の岩絵。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/85",
+  "https://lascaux.fr/wp-content/uploads/2024/03/School-Sheets-Primaires-St6.pdf",
+  "https://www.culture.gouv.fr/regions/DRAC-Nouvelle-Aquitaine/Actualites/La-grotte-de-Lascaux-nous-emerveille-depuis-80-ans",
+  "https://archeologie.culture.gouv.fr/lascaux/en/mediatheque/vierter-stier",
+  "https://archeologie.culture.gouv.fr/lascaux/en/themes-0",
+  "https://www.csmonitor.com/Arts-Culture/2016/1213/France-opens-Lascaux-replica-cave.-Is-it-better-than-the-real-thing"
+ ],
+ "checked": true
+}
