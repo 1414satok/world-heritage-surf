@@ -1,0 +1,36 @@
+{
+ "hook": "一度絶えた野牛が、人の手で森に戻ってきた。",
+ "summary": "ヨーロッパの平野を広く覆っていた古い森の姿が、ポーランドとベラルーシの国境に残っている。ビャウォヴィエジャの森は、長く王や皇帝の狩り場として守られたため、大規模に切り開かれることを免れた。\n\nこの森の主は、肩の盛り上がった大きな野牛、ヨーロッパバイソンだ。第一次世界大戦の混乱と密猟で、1919年ごろに野生の群れは絶滅した。しかし、動物園などで生き残っていた子孫を増やし、1950年代に森へ放した。今では2000頭近くが、柵に囲まれずに暮らす。森の中では、倒れた大木がそのまま横たわり、枯れ木にキノコや昆虫、鳥が集まる。1万2000種を超える虫などが見つかっている。オオカミやオオヤマネコもいて、食べる側と食べられる側のつながりが保たれている。\n\n森の中を通る国境の柵は、動物の行き来を妨げる問題になっている。二つの国が協力して守ることが、古い森の命を支える鍵である。",
+ "whyListed": "基準(ix)では、針葉樹と広葉樹の混ざる中央ヨーロッパの古い森が広く残り、枯れ木に支えられた菌類や虫から大型の肉食動物まで、食べ物のつながりが保たれている点が評価された。基準(x)では、自由に暮らすヨーロッパバイソンの最大の群れをはじめ、多くの動植物を守るうえで欠かせない点が認められた。",
+ "keyFacts": [
+  "1979年に登録され、1992年と2014年に範囲が広げられた",
+  "登録基準は(ix)と(x)",
+  "ポーランドとベラルーシにまたがる森",
+  "自由に暮らすヨーロッパバイソンの、世界最大の群れがいる",
+  "枯れ木も残る、古い森の生態系が保たれている"
+ ],
+ "related": [
+  {
+   "id": 1133,
+   "reason": "同じヨーロッパの、古いブナの森。"
+  },
+  {
+   "id": 29,
+   "reason": "同じポーランドの、王たちの古都。"
+  },
+  {
+   "id": 337,
+   "reason": "インドの、絶滅しかけたサイが増えた草原。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/33",
+  "https://www.cms.int/sites/default/files/publication/EuropeanBison_Bialowieza_POL.pdf",
+  "https://rewildingeurope.com/rewilding-in-action/wildlife-comeback/bison/",
+  "https://reform.news/en/1-176-european-bison-counted-in-polish-part-of-bialowieza-forest/amp/",
+  "https://reform.news/en/belarusian-part-of-belovezhskaya-pushcha-counts-784-bison",
+  "https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%A3%E3%82%A6%E3%82%A9%E3%83%B4%E3%82%A3%E3%82%A8%E3%82%B8%E3%83%A3%E3%81%AE%E6%A3%AE",
+  "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_Forest"
+ ],
+ "checked": true
+}
