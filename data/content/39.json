@@ -1,0 +1,36 @@
+{
+ "hook": "360万年前の人類の祖先の足あとが、火山灰に残っていた。",
+ "summary": "巨大な火山が崩れてできたくぼ地に、草原と湖、森があり、野生動物が一年を通じて暮らしている。タンザニア北部のンゴロンゴロ・クレーターは、壁が途切れずに残るカルデラとして世界最大とされる。底までの深さは約600メートル。\n\nくぼ地の外では、西の平原にオルドヴァイ渓谷が刻まれている。リーキー夫妻らの長い調査で、人類の祖先の化石や石器が次々に見つかった。南のラエトリには、360万年前に火山灰の上を歩いた祖先の足あとが残る。一帯には約2万5000頭の大型動物がすみ、数の減ったクロサイや、ライオンの群れも暮らす。ヌーの大群は、隣のセレンゲティと行き来しながら子を産む。\n\n1959年、牧畜を営むマサイの人々と野生動物が共に暮らす保護区になった。近年は住民の移住が進められ、自発的だとする政府と、強制だと批判する住民や人権団体の間で見方が分かれている。人類の歩みと動物の営みが、同じ大地に重なる場所である。",
+ "whyListed": "文化の面では、(iv)約400万年にわたる人類の進化と環境の変化を示す証拠が評価された。自然の面では、(vii)クレーターの景観と野生動物の集まり、(viii)世界最大の欠けのないカルデラと人類の化石の記録、(ix)セレンゲティとつながる生態系、(x)クロサイなど希少な動物と高い密度の肉食獣が認められた。",
+ "keyFacts": [
+  "1979年に登録され、2010年に文化の価値も認められて複合遺産になった",
+  "登録基準は(iv)(vii)(viii)(ix)(x)",
+  "タンザニアにあり、セレンゲティ国立公園と隣り合う",
+  "オルドヴァイ渓谷とラエトリの遺跡を含む",
+  "牧畜を営むマサイの人々が暮らす"
+ ],
+ "related": [
+  {
+   "id": 156,
+   "reason": "隣の国立公園。同じヌーの群れが行き来する。"
+  },
+  {
+   "id": 915,
+   "reason": "南アフリカにある、人類の化石の遺跡群。"
+  },
+  {
+   "id": 17,
+   "reason": "エチオピアにある、古い人類の化石が見つかった川の流域。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/39",
+  "https://science.nasa.gov/earth/earth-observatory/topography-of-olduvai-gorge-east-africa-4705",
+  "https://whc.unesco.org/document/153374",
+  "https://www.nasa.gov/image-article/olduvai-gorge-east-africa",
+  "https://www.hrw.org/news/2024/07/31/tanzania-indigenous-maasai-being-forcibly-relocated",
+  "https://whc.unesco.org/fr/actualites/2891",
+  "https://thecitizen.co.tz/tanzania/news/national/ngorongoro-relocation-flaws-exposed-as-samia-vows-action-5389620"
+ ],
+ "checked": true
+}
