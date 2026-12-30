@@ -1,0 +1,35 @@
+{
+ "hook": "ここにしかいない野生のヤギが、また消えかけている。",
+ "summary": "緑の高原が突然途切れ、足もとから1500メートル近くも崖が落ち込む。エチオピア北部のシミエン国立公園では、雨と川が何百万年もかけて大地を削り、とがった峰と深い谷を刻んだ。世界遺産が生まれた1978年に、最初に登録された12件の一つでもある。\n\n目がくらむ崖の岩棚を、大きく曲がった角をもつヤギが身軽に渡っていく。世界でもこの山地にしかいない、ワリアアイベックスだ。崖の上の草原では、胸に赤い模様のあるサル、ゲラダヒヒが、群れで草を食べる。イヌの仲間で最も数が少ないとされるエチオピアオオカミもいる。\n\n農地や放牧の広がりで動物が減り、公園は1996年に危機遺産となった。守る努力が実り、2017年に外れる。だが、北部の治安が悪くなって密猟が増え、ワリアは2024年に306頭と前の年の半分以下、翌年末は271頭になった。2026年には、絶滅のおそれが最も高い段階に入れられた。守る力が試されている。",
+ "whyListed": "基準(vii)では、長い浸食がつくった険しい崖と深い谷が続く、並外れて美しい景観が評価された。基準(x)では、この山地だけにすむワリアアイベックスをはじめ、エチオピアオオカミやゲラダヒヒなど、世界的に絶滅のおそれのある動物が暮らし、生き物の多様さを守る上で重要な点が認められた。",
+ "keyFacts": [
+  "1978年に登録された、最初の世界遺産の一つ",
+  "登録基準は(vii)と(x)",
+  "エチオピア北部の、険しい崖の続く山地",
+  "ワリアアイベックスは、ここだけにすむ",
+  "1996年から2017年まで、危機遺産だった"
+ ],
+ "related": [
+  {
+   "id": 18,
+   "reason": "同じエチオピアの、岩を掘って造った教会。"
+  },
+  {
+   "id": 1,
+   "reason": "同じ1978年に登録された、固有の生き物の島。"
+  },
+  {
+   "id": 75,
+   "reason": "アメリカの、川が削った大峡谷。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/9",
+  "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/93CD6532B724CCC686E82F434D367F32/S0030605325000341a.pdf/severe-decline-of-the-only-remaining-population-of-walia-ibex-in-ethiopia-proposed-actions-and-recommended-recategorization-as-critically-endangered.pdf",
+  "https://whc.unesco.org/en/decisions/?id_decision=8771",
+  "https://news.mongabay.com/short-article/ethiopias-iconic-walia-ibex-is-critically-endangered-once-again/",
+  "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%9F%E3%82%A8%E3%83%B3%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92",
+  "https://en.wikipedia.org/wiki/Simien_Mountains_National_Park"
+ ],
+ "checked": true
+}
