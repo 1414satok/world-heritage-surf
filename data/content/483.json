@@ -1,0 +1,36 @@
+{
+ "hook": "春と秋、ピラミッドの階段を光の蛇が下りてくる。",
+ "summary": "メキシコのユカタン半島に、暦と神話を石で形にしたマヤの都市がある。川のない石灰岩の土地で、人々を支えたのは「セノーテ」と呼ばれる地下水の泉だ。チチェン・イッツァという名も「イツァ人の井戸のほとり」を意味する。\n\n中央の神殿エル・カスティーヨは、9段を重ねたピラミッドである。春分と秋分のころ、午後の日差しが段の角の影を北の階段に落とし、うねる蛇のような模様が浮かぶ。階段の下には蛇の頭の石像があり、羽毛の蛇の神が降りてくるように見える。ただし、造った人々の狙いだったかは確かではない。この神殿の内側には、さらに古いピラミッドが包み込まれている。ほかに、球技を行った大きな競技場や、円い天文台カラコルも見られる。\n\n柱の並ぶ神殿や戦士の彫刻は、遠いメキシコ中央部の都市とよく似ている。征服の結果とする説には異論もあり、議論が続いている。二つの地域の様式が結びついた建築は、半島の文化に広く影響を与えた。",
+ "whyListed": "基準(i)では、大球戯場やククルカンの神殿、戦士の神殿などが、均整と彫刻の美しさで古代メキシコと中央アメリカの建築の傑作とされた。基準(ii)では、10〜15世紀にユカタン半島全体へ影響を与えた点、基準(iii)では、マヤとメキシコ中央部の文化が融合した文明を伝える、半島で最も重要な遺跡である点が認められた。",
+ "keyFacts": [
+  "1988年に登録された、メキシコのマヤ文明の遺跡",
+  "登録基準は(i)(ii)(iii)",
+  "ピラミッド形の神殿「エル・カスティーヨ」で知られる",
+  "名は「イツァ人の井戸のほとり」を意味する",
+  "マヤとメキシコ中央部の様式が融合している"
+ ],
+ "related": [
+  {
+   "id": 411,
+   "reason": "同じメキシコの森にある、より古い時代のマヤの都市。"
+  },
+  {
+   "id": 414,
+   "reason": "メキシコ中央部の、羽毛の蛇の神殿がある大都市。"
+  },
+  {
+   "id": 64,
+   "reason": "グアテマラにある、森の中のマヤの大都市。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/483",
+  "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/chichen_itza.htm",
+  "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+  "https://multiverse.ssl.berkeley.edu/Calendar-in-the-Sky/Articles/the-descent-of-kukulkan",
+  "https://www.proquest.com/docview/1843808074",
+  "https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/view/1335",
+  "https://en.wikipedia.org/wiki/Chichen_Itza"
+ ],
+ "checked": true
+}

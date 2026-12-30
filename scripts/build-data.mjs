@@ -67,7 +67,7 @@ for (const s of unesco) if (s.iso_codes?.length === 1) REGION_OF[s.iso_codes[0]]
 const regions = (s) => ((s.iso_codes?.length ?? 0) > 1 ? [...new Set(s.iso_codes.map((c) => REGION_OF[c]))].sort() : [s.region]);
 const sites = [], review = [];
 for (const s of unesco) {
-  const o = overrides[s.id] ?? {}, it = items.get(s.id)[0], jw = jawiki.get(s.id), c = criteria(s), rep = LOCATIONS[s.id], loc = location(s) ?? rep;
+  const o = overrides[s.id] ?? {}, it = items.get(s.id)[0], jw = jawiki.get(s.id), c = criteria(s), rep = LOCATIONS[s.id], loc = o.at ? { lat: o.at[0], lng: o.at[1] } : location(s) ?? rep; // at: 代表の位置を手で決めたもの
   const seen = new Map();
   for (const [f, sources] of cand.get(s.id)) {
     const x = inspect(f, info.get(f)), dup = seen.get(x.file);
