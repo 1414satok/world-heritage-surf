@@ -3,6 +3,7 @@ import { BASIS, CATEGORY, CRITERIA, loadDetail, place, REGION, type Data, type D
 import { Icon, Shape, type IconName } from "./icons";
 import { Photo } from "./Photo";
 import { closeSite, openSite, restoreFocus } from "./route";
+import { loadPlaces, type Place } from "./places";
 import { markSeen, toggle, useRecords } from "./store";
 
 const MiniMap = lazy(() => import("./MiniMap"));
@@ -17,8 +18,9 @@ const sourceName = (u: string) => { const w = /^https:\/\/(ja|en)\.wikipedia\.or
 
 export function DetailView({ s, data, onTag }: { s: Site; data: Data; onTag: (tag: string) => void }) {
   const rec = useRecords(), box = useRef<HTMLDivElement>(null), mapAt = useRef<HTMLDivElement>(null);
-  const [d, setD] = useState<Detail>(), [error, setError] = useState(false), [open, setOpen] = useState<string>(), [near, setNear] = useState(false);
+  const [d, setD] = useState<Detail>(), [error, setError] = useState(false), [open, setOpen] = useState<string>(), [near, setNear] = useState(false), [places, setPlaces] = useState<Place[] | null>();
   const get = () => { setError(false); loadDetail(s.id).then(setD).catch(() => setError(true)); };
+  useEffect(() => { let live = true; loadPlaces().then((m) => { if (live) setPlaces(m.get(s.id) ?? null); }).catch(() => { if (live) setPlaces(null); }); return () => { live = false; }; }, [s.id]);
   useEffect(() => { get(); markSeen(s.id); box.current?.focus({ preventScroll: true }); }, [s.id]);
   useEffect(() => () => { setTimeout(restoreFocus); }, []);
   useEffect(() => { const k = (e: KeyboardEvent) => { if (e.key === "Escape") closeSite(); }; addEventListener("keydown", k); return () => removeEventListener("keydown", k); }, []);
@@ -61,7 +63,7 @@ export function DetailView({ s, data, onTag }: { s: Site; data: Data; onTag: (ta
         </dl>
 
         <h2>場所</h2>
-        <div ref={mapAt} className="mini-box">{near && s.lat != null && <Suspense fallback={null}><MiniMap s={s} /></Suspense>}</div>
+        <div ref={mapAt}>{near && s.lat != null && places !== undefined ? <Suspense fallback={<div className="mini-box" />}><MiniMap s={s} places={places ?? undefined} /></Suspense> : <div className="mini-box" />}</div>
         {d?.locationNote && <p className="hint"><strong>代表地点</strong>: {d.locationNote.name}。この遺産は広い範囲に点在するため、構成資産の1つの位置を示しています。</p>}
 
         {d && <><h2>もっと調べる</h2>

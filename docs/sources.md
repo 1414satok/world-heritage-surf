@@ -56,3 +56,11 @@ User-Agentは `world-heritage-surf/0.1 (+https://github.com/1414satok)`。2026-1
 | Wikidata（P757とP625） | 868の構成資産の座標、構成資産の日本語名 | CC0 |
 | フランス語版Wikipedia「Sites funéraires et mémoriels de la Première Guerre mondiale (Front Ouest)」 | 1567の構成資産の座標 | CC BY-SA 4.0 |
 | [Natural Earth](https://www.naturalearthdata.com/) 1:10m（populated places、admin 1 states/provinces） | 地点に付ける町、州、県の日本語名 | パブリックドメイン |
+
+### 元データの座標を直したもの
+
+Wikidataの同じ資産の座標と突き合わせ、明らかな誤りだけを直した（`data/place-overrides.json` の `fix`、`skip`、`add`）。
+
+- Wikidataの座標に替えた: 598-005（プロボタ修道院）、893-014（ラウラセアス州立公園）、1010-002（コール・ロリ）、1162-004（フレデフォートの採石場）
+- 正しい値が確かでないため、地点作りに使わない: 208-005〜007（バーミヤン渓谷の東側。経度が約1度西にずれている）、368-028、368-031、368-035
+- 元の一覧にないため、Wikidataの座標で足した: 430-008（アントニヌスの長城）

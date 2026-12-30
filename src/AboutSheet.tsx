@@ -9,6 +9,7 @@ export function AboutSheet({ onClose }: { onClose: () => void }) {
       <p>加工後のデータも CC BY-SA 4.0 です。国名や所属はUNESCOの記載に従っています。</p>
       <h3>日本語名と記事へのリンク</h3>
       <p><A h="https://ja.wikipedia.org/wiki/世界遺産の一覧">日本語版Wikipediaの「世界遺産の一覧」</A>の執筆者（<A h="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</A>）、<A h="https://www.wikidata.org/">Wikidata</A>（<A h="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0</A>）</p>
+      <p>地図の地点の一部は、<A h="https://fr.wikipedia.org/wiki/Sites_funéraires_et_mémoriels_de_la_Première_Guerre_mondiale_(Front_Ouest)">フランス語版Wikipediaの西部戦線の一覧</A>の執筆者（<A h="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">CC BY-SA 4.0</A>）、地点の町や州の名前は<A h="https://www.naturalearthdata.com/">Natural Earth</A>（パブリックドメイン）</p>
       <h3>写真</h3>
       <p><A h="https://commons.wikimedia.org/">Wikimedia Commons</A>の写真です。ライセンスは1枚ごとに違います。作者とライセンスは、各遺産の詳細の下にあります。画面に合わせて切り取ったり、ぼかした背景を加えたりして表示しています。</p>
       <h3>地図</h3>

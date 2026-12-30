@@ -16,8 +16,11 @@ writeJson("public/data/index.json", { countries, tags: tags.map((t) => [t.axis, 
   id: s.id, ja: s.nameJa, ...(YOMI[s.id] ? { yo: YOMI[s.id] } : {}), en: s.nameEn, c: s.countries, ...(s.countries.length ? {} : { cn: NOTE[s.id] ?? s.countryNote }),
   r: s.regions, k: s.category, cr: s.criteria, y: s.yearInscribed, ...(s.inDanger ? { d: 1 } : {}), lat: s.lat, lng: s.lng,
   ...(tagOf(s.id).length ? { tg: tagOf(s.id) } : {}), ...(p ? { t: p.thumbUrl, f: p.fit, ...(p.focus ? { o: p.focus } : {}) } : {}) }; }) });
+// 地図の地点（複数の地点をもつ遺産だけ）: 名前、緯度、経度、資産の数
+const places = readJson("data/places.json");
+writeJson("public/data/places.json", Object.fromEntries(Object.entries(places).map(([id, p]) => [id, p.places.map((q) => [q.name, q.lat, q.lng, q.n])])));
 // 解説は data/content/<ID>.json に1件ずつ置く
 const content = (id) => (existsSync(`data/content/${id}.json`) ? readJson(`data/content/${id}.json`) : undefined);
 const parts = Array.from({ length: 16 }, () => ({}));
-for (const s of sites) parts[s.id % 16][s.id] = { nameJaSource: s.nameJaSource, extensions: s.extensions, criteriaAdded: s.criteriaAdded, locationNote: s.locationNote, photos: s.photos, links: s.links, content: content(s.id) };
+for (const s of sites) parts[s.id % 16][s.id] = { nameJaSource: s.nameJaSource, extensions: s.extensions, criteriaAdded: s.criteriaAdded, locationNote: places[s.id] ? undefined : s.locationNote, photos: s.photos, links: s.links, content: content(s.id) };
 parts.forEach((p, i) => writeJson(`public/data/detail-${i}.json`, p));
