@@ -56,11 +56,15 @@ function label(c, m) {
 }
 
 const over = readJson("data/place-overrides.json"), out = {};
-for (const [id, list] of [...comps].sort((a, b) => a[0] - b[0])) {
+for (const [id, raw] of [...comps].sort((a, b) => a[0] - b[0])) {
+  // fix: 元データの座標の誤りを直す。skip: 直す値が確かでないので使わない。add: 元データにない資産を足す
+  const o = over[id] ?? {}, same0 = (c, r) => key(c.ref) === key(r);
+  for (const r of [...Object.keys(o.fix ?? {}), ...Object.keys(o.skip ?? {})]) if (!raw.some((c) => same0(c, r))) throw new Error(`${id}: ${r} がない`);
+  const list = [...raw.filter((c) => !Object.keys(o.skip ?? {}).some((r) => same0(c, r))).map((c) => { const f = Object.entries(o.fix ?? {}).find(([r]) => same0(c, r))?.[1]; return f ? { ...c, lat: f[0], lng: f[1] } : c; }), ...(o.add ?? [])];
   if (list.length < 2) continue;
-  const o = over[id] ?? {}; let limit = o.maxKm ?? LIMIT, groups;
+  let limit = o.maxKm ?? LIMIT, groups;
   if (o.groups) {
-    const left = new Set(list); limit = null;
+    const left = new Set(list); limit = o.maxKm ?? null;
     groups = o.groups.map((g) => { const c = [...left].filter((x) => g.rest || g.refs.some((r) => new RegExp(r).test(x.ref) || new RegExp(r).test(x.name))); c.forEach((x) => left.delete(x)); return Object.assign(c, { label: g.name }); });
     if (left.size || groups.some((g) => !g.length)) throw new Error(`${id}: 個別の指定が合わない（残り ${[...left].map((x) => x.ref + " " + x.name)}）`);
   } else {
@@ -79,6 +83,14 @@ for (const [id, list] of [...comps].sort((a, b) => a[0] - b[0])) {
     const dir = g.map((p) => ["東", "北東", "北", "北西", "西", "南西", "南", "南東"][(Math.round(Math.atan2(p.lat - c.lat, (p.lng - c.lng) * Math.cos(c.lat * RAD)) / (Math.PI / 4)) + 8) % 8]);
     g.forEach((p, i) => { p.name += dir.filter((d) => d === dir[i]).length === 1 ? `（${dir[i]}側）` : `（${dir[i]}側${dir.slice(0, i + 1).filter((d) => d === dir[i]).length}）`; }); }
   for (const p of places) delete p.base;
+  // rename: 自動で付いた名前を直す。[名前, 資産名の一部] なら、ピンもその資産の位置に置く
+  for (const [from, to] of Object.entries(o.rename ?? {})) {
+    const i = places.findIndex((p) => p.name === from), [name, at] = [to].flat();
+    if (i < 0) throw new Error(`${id}: 「${from}」という地点がない（${places.map((p) => p.name)}）`);
+    const c = at ? groups[i].find((x) => x.name.includes(at)) : undefined; if (at && !c) throw new Error(`${id}: ${from} に ${at} がない`);
+    Object.assign(places[i], { renamed: name }, c ? { lat: +c.lat.toFixed(5), lng: +c.lng.toFixed(5) } : {});
+  }
+  for (const p of places) if (p.renamed) { p.name = p.renamed; p.kind = "指定"; delete p.renamed; }
   places.sort((a, b) => b.n - a.n || b.lat - a.lat);
   out[id] = { limit, ...(source[id] ? { source: source[id] } : {}), places };
 }
