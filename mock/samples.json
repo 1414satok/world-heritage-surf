@@ -1,0 +1,166 @@
+[
+  {
+    "id": 326,
+    "hue": 18,
+    "focus": "50% 60%",
+    "hook": "岩の裂け目を抜けると、崖に彫られた巨大な正面が現れる。",
+    "tags": [
+      "岩を彫る",
+      "交易路",
+      "水を操る"
+    ],
+    "nameJa": "ペトラ",
+    "nameEn": "Petra",
+    "countries": [
+      "ヨルダン"
+    ],
+    "year": 1985,
+    "category": "Cultural",
+    "criteria": "(i)(iii)(iv)",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Treasury%2C_Petra%2C_Jordan5.jpg/1280px-The_Treasury%2C_Petra%2C_Jordan5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2256,
+      "h": 3726,
+      "page": "https://commons.wikimedia.org/wiki/File:The_Treasury,_Petra,_Jordan5.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": 98,
+    "hue": 185,
+    "focus": "42% 50%",
+    "hook": "湖をせき止めているのは、コケと石灰がつくったダム。",
+    "tags": [
+      "カルスト",
+      "湖と滝"
+    ],
+    "nameJa": "プリトヴィツェ湖群国立公園",
+    "nameEn": "Plitvice Lakes National Park",
+    "countries": [
+      "クロアチア"
+    ],
+    "year": 1979,
+    "category": "Natural",
+    "criteria": "(vii)(viii)(ix)",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plitvice_Lakes_National_Park_%282%29.jpg/1280px-Plitvice_Lakes_National_Park_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 3456,
+      "h": 2304,
+      "page": "https://commons.wikimedia.org/wiki/File:Plitvice_Lakes_National_Park_(2).jpg",
+      "author": "Pablo BM from London, England",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": 661,
+    "hue": 225,
+    "focus": "33% 50%",
+    "hook": "明治の競売で、23円50銭で落札された城。",
+    "tags": [
+      "城",
+      "木造建築"
+    ],
+    "nameJa": "姫路城",
+    "nameEn": "Himeji-jo",
+    "countries": [
+      "日本"
+    ],
+    "year": 1993,
+    "category": "Cultural",
+    "criteria": "(i)(iv)",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/1280px-Himeji_castle_in_may_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 5632,
+      "h": 3754,
+      "page": "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg",
+      "author": "Nikos Kitsakis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": 80,
+    "hue": 75,
+    "focus": "38% 50%",
+    "hook": "修道院は革命のあと、1863年まで監獄だった。",
+    "tags": [
+      "ゴシック",
+      "修道院",
+      "巡礼"
+    ],
+    "nameJa": "モン＝サン＝ミシェルとその湾",
+    "nameEn": "Mont-Saint-Michel and its Bay",
+    "countries": [
+      "フランス"
+    ],
+    "year": 1979,
+    "category": "Cultural",
+    "criteria": "(i)(iii)",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2017-04_Mont_Saint-Michel_06.jpg/1280px-2017-04_Mont_Saint-Michel_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 5964,
+      "h": 3355,
+      "page": "https://commons.wikimedia.org/wiki/File:2017-04_Mont_Saint-Michel_06.jpg",
+      "author": "Antoine Lamielle",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": 688,
+    "hue": 135,
+    "focus": "50% 50%",
+    "hook": "17か所のうち、寺社でないのは二条城だけ。",
+    "tags": [
+      "木造建築",
+      "庭園",
+      "古都"
+    ],
+    "nameJa": "古都京都の文化財",
+    "nameEn": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+    "countries": [
+      "日本"
+    ],
+    "year": 1994,
+    "category": "Cultural",
+    "criteria": "(ii)(iv)",
+    "photo": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Kinkakuji_2004-09-21.jpg/1280px-Kinkakuji_2004-09-21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "w": 2272,
+      "h": 1704,
+      "page": "https://commons.wikimedia.org/wiki/File:Kinkakuji_2004-09-21.jpg",
+      "author": "Keith Pomakis",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    }
+  },
+  {
+    "id": 357,
+    "hue": 40,
+    "focus": "50% 50%",
+    "nameJa": "ギョレメ国立公園とカッパドキアの岩窟群",
+    "hook": "",
+    "tags": [
+      "岩を彫る"
+    ],
+    "nameEn": "Göreme National Park and the Rock Sites of Cappadocia",
+    "countries": [
+      "トルコ"
+    ],
+    "year": 1985,
+    "category": "Mixed",
+    "criteria": "(i)(iii)(v)(vii)",
+    "photo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vallegoreme2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "w": 771,
+      "h": 520,
+      "page": "https://commons.wikimedia.org/wiki/File:Vallegoreme2.jpg",
+      "author": "Samoano",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  }
+]

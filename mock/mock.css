@@ -1,0 +1,102 @@
+* { box-sizing: border-box; margin: 0; }
+html, body, #root { height: 100%; }
+body { font: 16px/1.8 "Hiragino Sans", system-ui, sans-serif; -webkit-text-size-adjust: 100%;
+  background: light-dark(#fff, #0e1112); color: light-dark(#14191b, #edf1f2); }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+img { display: block; width: 100%; height: auto; object-fit: cover; background: light-dark(#d9dfe1, #262c2f); }
+h1 { line-height: 1.3; word-break: auto-phrase; }
+:focus-visible { outline: 3px solid #2f8cff; outline-offset: 2px; }
+
+.screen { height: 100dvh; display: flex; flex-direction: column; max-width: 480px; margin: auto; position: relative; }
+.scroll { flex: 1; overflow-y: auto; min-height: 0; scrollbar-width: none; }
+.tabs { display: flex; padding: 4px 4px max(8px, env(safe-area-inset-bottom)); }
+.tabs span { flex: 1; min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  font-size: 11px; line-height: 1.5; opacity: .62; }
+.tabs .on { opacity: 1; font-weight: 700; }
+.date { display: flex; align-items: center; font-size: 16px; }
+.date button { width: 48px; height: 48px; display: grid; place-items: center; }
+.marks { display: flex; }
+.marks button { min-height: 48px; display: flex; align-items: center; gap: 8px; }
+.marks [aria-pressed=true] svg { color: #ff5a5f; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags button { min-height: 44px; min-width: 44px; }
+.credit { font-size: 12px; line-height: 1.6; }
+.credit a { color: inherit; display: inline-block; padding: 4px 0; }
+.next { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; margin-top: 20px; }
+.next img { height: 104px; }
+.next b { display: block; line-height: 1.5; margin-bottom: 4px; word-break: auto-phrase; }
+.next span { line-height: 1.65; }
+.body p + p { margin-top: 1em; }
+.surf .scroll { scroll-snap-type: y mandatory; }
+.surf section { scroll-snap-align: start; scroll-snap-stop: always; position: relative; }
+
+/* A案: 写真が画面を満たし、文字は写真の上に置く */
+.a h1 { font-weight: 800; font-size: 34px; }
+.a .over { color: #fff; }
+.a .meta { font-size: 14px; }
+.a .tags button { padding: 0 16px; border-radius: 22px; background: light-dark(#e9eef0, #242b2e); }
+.a.today .hero { position: relative; height: calc(100dvh - 110px); }
+.a.today .hero img { height: 100%; }
+.a.today .hero::after, .a.surf section::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(#0007, #0000 16%, #0000 42%, #000a 68%, #000d); }
+.a.today .date { position: absolute; top: env(safe-area-inset-top); left: 4px; color: #fff; z-index: 1; font-weight: 600; }
+.a.today .over { position: absolute; inset: auto 20px 26px; z-index: 1; }
+.a.today h1 { font-size: 52px; }
+.a.today .hook { font-size: 20px; line-height: 1.6; font-weight: 600; margin-top: 12px; word-break: auto-phrase; }
+.a .sheet { padding: 12px 20px 40px; }
+.a .sheet .marks { gap: 24px; margin-bottom: 16px; }
+.a h2 { font-size: 21px; margin: 40px 0 12px; }
+.a .sheet > .credit { margin-top: 16px; }
+.a.surf { background: #000; color: #fff; }
+.a.surf section { height: 100%; overflow: hidden; }
+.a.surf img { height: 100%; }
+.a.surf .over { position: absolute; inset: auto 84px 14px 20px; z-index: 1; }
+.a.surf .hook { font-size: 17px; line-height: 1.65; margin-bottom: 10px; word-break: auto-phrase; }
+.a.surf h1 { font-size: 30px; }
+.a.surf .tags { margin: 12px 0 6px; }
+.a.surf .tags button { background: #fff3; backdrop-filter: blur(12px); }
+.a.surf .marks { position: absolute; right: 8px; bottom: 24px; flex-direction: column; gap: 12px; z-index: 1; }
+.a.surf .marks button { flex-direction: column; gap: 2px; font-size: 11px; width: 68px; min-height: 56px; padding: 0; justify-content: center; }
+
+/* B案: 写真は切らずに見せ、一言を大きく読ませる。地の色は写真に合わせる */
+.b { --ground: light-dark(oklch(.955 .022 var(--h, 220)), oklch(.225 .025 var(--h, 220)));
+  --ink: light-dark(oklch(.27 .05 var(--h, 220)), oklch(.94 .02 var(--h, 220))); }
+.b.today, .b.surf section { background: light-dark(oklch(.955 .022 var(--h)), oklch(.225 .025 var(--h)));
+  color: light-dark(oklch(.27 .05 var(--h)), oklch(.94 .02 var(--h))); }
+.b h1, .b .hook, .b h2, .b .body { font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; }
+.b h1 { font-weight: 600; }
+.b .hook { font-weight: 600; font-size: 29px; line-height: 1.55; word-break: auto-phrase; }
+.b .credit { padding: 4px 20px 0; opacity: .8; }
+.b .tags { gap: 0 22px; }
+.b .tags button { padding: 0; text-align: left; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.b .marks { gap: 24px; }
+.b .marks button { padding: 0; }
+.b.today .date { padding: env(safe-area-inset-top) 4px 0; }
+.b.today header { padding: 4px 20px 18px; }
+.b.today h1 { font-size: 44px; }
+.b .meta { font-size: 15px; }
+.b .sheet { padding: 28px 20px 32px; }
+.b .body { font-size: 18px; line-height: 2; margin-top: 22px; }
+.b h2 { font-size: 23px; font-weight: 600; margin: 44px 0 0; }
+.b h2 + .tags { margin-top: 10px; }
+.b .sheet .credit { padding: 6px 0 0; }
+.b .sheet .marks { margin-top: 28px; }
+.b.surf section { height: calc(100% - 64px); display: flex; flex-direction: column; overflow: hidden; }
+.b.surf section:last-child { height: 100%; }
+.b.surf img { flex: 0 1 auto; min-height: 0; }
+.b.surf .words { padding: clamp(14px, 4dvh, 36px) 20px 0; flex: 0 0 auto; }
+.b.surf .hook { font-size: 31px; }
+.b.surf h1 { font-size: 21px; margin-top: clamp(12px, 3dvh, 26px); }
+.b.surf .credit, .b.surf .tags, .b.surf .marks { flex: 0 0 auto; }
+.b.surf .tags { padding: 6px 20px 0; }
+.b.surf .marks { padding: 0 20px 8px; margin-top: auto; }
+
+/* 比較ページ */
+.compare { padding: 20px; }
+.bar { display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: center; margin-bottom: 20px; }
+.bar button { min-height: 44px; padding: 0 18px; border-bottom: 3px solid transparent; }
+.bar [aria-pressed=true] { font-weight: 700; border-color: currentColor; }
+.phones { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px 48px; }
+figcaption { font-weight: 700; margin-bottom: 8px; }
+iframe { width: 390px; height: 844px; border: 0; border-radius: 28px; display: block; box-shadow: 0 0 0 1px #8886; }
+@media (max-height: 740px) { .b.surf .hook { font-size: 24px; } .b.surf h1 { font-size: 19px; } }
