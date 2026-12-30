@@ -85,7 +85,7 @@ h1 { line-height: 1.3; word-break: auto-phrase; }
 .b.surf section:last-child { height: 100%; }
 .b.surf img { flex: 0 1 auto; min-height: 0; }
 .b.surf .words { padding: clamp(14px, 4dvh, 36px) 20px 0; flex: 0 0 auto; }
-.b.surf .hook { font-size: 31px; }
+.b.surf .hook { font-size: 27px; }
 .b.surf h1 { font-size: 21px; margin-top: clamp(12px, 3dvh, 26px); }
 .b.surf .credit, .b.surf .tags, .b.surf .marks { flex: 0 0 auto; }
 .b.surf .tags { padding: 6px 20px 0; }
