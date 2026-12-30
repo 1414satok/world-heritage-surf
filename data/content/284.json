@@ -1,0 +1,37 @@
+{
+ "hook": "王たちの狩り場だった森が、サイを守る砦になった。",
+ "summary": "雪のヒマラヤを北に望むネパールの南の端に、蒸し暑い低地の森が広がっている。山の国という印象とは違うこのチトワンには、よろいのような皮膚のインドサイと、ベンガルトラが暮らす。\n\n19世紀の半ばから、ここは王族や貴族の狩り場だった。大がかりな狩りで多くの動物が撃たれたが、立ち入りの制限とマラリアのため、広い森が残った。1950年代から開拓と密猟が進み、約800頭いたサイは1960年代の終わりに100頭ほどに減る。危機感が高まり、1973年に国で最初の国立公園ができた。密猟の取り締まりが続けられ、2021年の調査では694頭まで増えている。世界で2番目に大きな集団だ。\n\nサラソウジュの森と、川の洪水がつくる背の高い草原が、すみかを支える。川には、細長い口のワニ、ガビアルもいる。かつて山のふもとに長く続いていた「タライ」の自然を、まとまって残す貴重な場所である。",
+ "whyListed": "基準(vii)では、ヒマラヤを背にした森と川、草原の美しい景観が評価された。基準(ix)では、最も広くよく残るサラソウジュの森をはじめ、ふもとの低地の生態系と、川がつくる地形の働きを示す点、基準(x)では、世界で2番目に大きいインドサイの集団やベンガルトラなど、多様な生き物のすみかである点が認められた。",
+ "keyFacts": [
+  "1984年に登録された、ネパールの国立公園",
+  "登録基準は(vii)(ix)(x)",
+  "1973年にできた、ネパールで最初の国立公園",
+  "インドサイの、世界で2番目に大きな集団がすむ",
+  "ベンガルトラやガビアルもいる"
+ ],
+ "related": [
+  {
+   "id": 337,
+   "reason": "インドの、世界で最も多くのインドサイがすむ草原。"
+  },
+  {
+   "id": 120,
+   "reason": "同じネパールの、世界一高い山のある国立公園。"
+  },
+  {
+   "id": 121,
+   "reason": "同じネパールの、王たちの都があった盆地。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/284",
+  "https://webarchive.unesco.org/web/20151212130406/http://whc.unesco.org/archive/advisory_body_evaluation/284.pdf",
+  "https://doi.org/10.1017/S0030605300000302",
+  "https://pachydermjournal.org/index.php/pachyderm/article/download/820/799/1878",
+  "https://www.ntnc.org.np/news/752-one-horned-rhinos-nepal-determined-national-rhino-count-2021",
+  "https://kathmandupost.com/climate-environment/2021/04/10/nepal-has-752-one-horned-rhinos-new-census-reveals",
+  "https://en.wikipedia.org/wiki/Chitwan_National_Park",
+  "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%88%E3%83%AF%E3%83%B3%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92"
+ ],
+ "checked": true
+}
