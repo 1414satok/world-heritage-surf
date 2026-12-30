@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env*
+
+# 取得した元データは公開リポジトリに入れない（docs/plan.md）
+data/raw/
