@@ -8,7 +8,7 @@ import { markSeen, toggle, useRecords } from "./store";
 const MiniMap = lazy(() => import("./MiniMap"));
 const MARKS: [("fav" | "been" | "want"), IconName, string][] = [["fav", "fav", "お気に入り"], ["been", "been", "行った"], ["want", "want", "行きたい"]];
 
-const HOSTS: Record<string, string> = { "whc.unesco.org": "UNESCO World Heritage Centre", "online.bunka.go.jp": "文化庁 文化遺産オンライン", "www.mlit.go.jp": "国土交通省 多言語解説文データベース", "www.env.go.jp": "環境省",
+const HOSTS: Record<string, string> = { "whc.unesco.org": "UNESCO World Heritage Centre", "online.bunka.go.jp": "文化庁 文化遺産オンライン", "www.mlit.go.jp": "国土交通省 多言語解説文データベース", "www.env.go.jp": "環境省", "www.rinya.maff.go.jp": "林野庁",
   "www.city.kyoto.lg.jp": "京都市", "www.kiyomizudera.or.jp": "清水寺", "www.miyajima.or.jp": "宮島観光協会", "www.pref.aomori.lg.jp": "青森県", "www.pref.shimane.lg.jp": "島根県", "www.chusonji.or.jp": "中尊寺", "www.pref.yamanashi.jp": "山梨県",
   "www.cas.go.jp": "内閣官房", "www.city.nagasaki.lg.jp": "長崎市", "okinoshima-heritage.jp": "「神宿る島」宗像・沖ノ島と関連遺産群 公式パンフレット", "www.city.sakai.lg.jp": "堺市", "www.city.hiroshima.lg.jp": "広島市", "www.mext.go.jp": "文部科学省",
   "www.pref.wakayama.lg.jp": "和歌山県", "100m2.shiretoko.or.jp": "しれとこ100平方メートル運動", "ryukyushimpo.jp": "琉球新報", "bunshun.jp": "文春オンライン", "www.kobe-np.co.jp": "神戸新聞", "www.pbs.org": "PBS NOVA" };

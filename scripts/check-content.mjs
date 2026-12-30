@@ -28,6 +28,6 @@ if (midokoro > all.length / 3) errors.push(`「見どころは」が${midokoro}/
 const stock = all.filter((x) => /(遺産である|価値がある|遺産だ)。$/.test(x.c.summary)).map((x) => x.id);
 const target = readJson("data/candidates.json").sites, done = new Set(all.filter((x) => x.c.checked).map((x) => x.id));
 rows.push(`\n癖: 「見どころは」${midokoro}/${all.length}件、「〜遺産である」などの結び ${stock.length}件 [${stock}]`, `同じ書き出し（6字）: ${group((c) => c.summary.slice(0, 6))}`, `同じ結び（5字）: ${group((c) => c.summary.trim().slice(-6, -1))}`,
-  `候補300件のうち照合済み ${target.filter((i) => done.has(i)).length}件、次: ${target.filter((i) => !done.has(i)).slice(0, 20).join(" ")}`);
+  `候補${target.length}件のうち照合済み ${target.filter((i) => done.has(i)).length}件、次: ${target.filter((i) => !done.has(i)).slice(0, 20).join(" ")}`);
 console.log(rows.join("\n") + `\n解説 ${rows.length}件、誤り ${errors.length}件${errors.length ? "\n" + errors.join("\n") : ""}`);
 process.exitCode = errors.length ? 1 : 0;
