@@ -1,0 +1,35 @@
+{
+ "hook": "モスクの柱の森のまん中に、大聖堂が建っている。",
+ "summary": "薄暗い広間に、赤と白のしまのアーチが二段に重なり、850本ほどの柱が林のように続く。スペイン南部のコルドバの大モスクは、8世紀の終わりに建て始められ、町の成長に合わせて何度も広げられた。柱の一部は、ローマや西ゴートの古い建物から運ばれたものだ。\n\nそのころコルドバは、イベリア半島のイスラム王朝の都だった。10世紀には、およそ300のモスクと大きな図書館をもち、バグダッドやコンスタンティノープルと並ぶほど栄えた。学問と技が集まり、町にはイスラム教徒のほか、ユダヤ教徒やキリスト教徒も暮らしていた。\n\n1236年、キリスト教の王がこの町を取ると、モスクは大聖堂として使われる。16世紀には柱の一部を取り除き、中央に高い天井の聖堂を建てた。二つの信仰の建物が、一つの屋根の下に重なっている。川に架かるローマの橋、ユダヤ人の住んだ細い路地まで、旧市街には、移り変わる人々の跡が残る。",
+ "whyListed": "基準(i)では、大きさと内部の高さの大胆さで、後にまねされることのなかった大モスクの独創性、基準(ii)では、そのモスクが西のイスラム世界の芸術や、19世紀の建築に影響した点が評価された。基準(iii)では、栄えたコルドバのカリフの国を伝える点、基準(iv)では、イスラムの宗教建築の優れた例である点が認められた。",
+ "keyFacts": [
+  "1984年に登録され、1994年に範囲が広げられた、スペインの古都",
+  "登録基準は(i)(ii)(iii)(iv)",
+  "イスラム王朝の都として、10世紀に栄えた",
+  "大モスクは、1236年から大聖堂になった",
+  "モスクの中央に、16世紀の聖堂がある"
+ ],
+ "related": [
+  {
+   "id": 314,
+   "reason": "同じスペインの、イスラムの王朝が残した宮殿。"
+  },
+  {
+   "id": 379,
+   "reason": "同じスペインの、三つの宗教が共に暮らした都。"
+  },
+  {
+   "id": 383,
+   "reason": "同じスペインの、モスクの跡に建つ大聖堂。"
+  }
+ ],
+ "sources": [
+  "https://whc.unesco.org/en/list/313",
+  "https://www.nationalgeographic.com/history/history-magazine/article/cordobas-mosque-cathedral-showcases-spains-muslim-heritage",
+  "https://lacasadelaarquitectura.es/en/resource/mosque-cathedral-of-cordoba/9d160bea-21e2-4647-8e22-03fe096a785a",
+  "https://www.mezquita-catedraldecordoba.es/en/descubre-el-monumento/el-edificio/capilla-mayor-crucero-y-coro/",
+  "https://en.wikipedia.org/wiki/Historic_centre_of_C%C3%B3rdoba",
+  "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%AB%E3%83%89%E3%83%90%E6%AD%B4%E5%8F%B2%E5%9C%B0%E5%8C%BA"
+ ],
+ "checked": true
+}
