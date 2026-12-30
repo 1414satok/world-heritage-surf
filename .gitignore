@@ -4,7 +4,7 @@ dist/
 *.local
 .env*
 
-# 取得した元データは公開リポジトリに入れない（docs/plan.md）
+# 取得した元データは公開リポジトリに入れない
 data/raw/
 
 # 確認ページ用に作り直せるもの
@@ -12,3 +12,8 @@ data/build/
 
 # data/sites.json から作る配信用
 public/data/
+
+# 手元だけに置く作業メモ
+CLAUDE.local.md
+/docs/plan.md
+/docs/spec.md

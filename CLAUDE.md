@@ -3,8 +3,7 @@
 世界遺産を気軽に次々と見て知るための、本人1人用の静的PWA。
 迷ったら「開いてすぐ、見て楽しいか」で判断する。検定対策はその次。
 
-- 仕様: [docs/spec.md](docs/spec.md)
-- 決定事項、段階1の計画、現在地: [docs/plan.md](docs/plan.md)（作業前に必ず読む。仕様と違う点はこちらを優先し、進んだら更新する）
+手元の作業メモがある環境では、`CLAUDE.local.md`（Git管理外）を先に読む。
 
 ## 進め方
 
@@ -14,7 +13,7 @@
 
 ## 守ること
 
-- リポジトリは公開する前提。本名、実際のメールアドレス、Mac内のフォルダのパス、`data/raw/` の中身を、ファイルにもコミットにも入れない
+- リポジトリは公開している。Git管理外のファイルを追加しない。本名、実際のメールアドレス、Mac内のフォルダのパス、`data/raw/` の中身を、ファイルにもコミットにも入れない
 - サーバー、ログイン、有料サービス、APIキーは使わない
 - UNESCOの `/api/` とダウンロード用パスは robots.txt で禁止。自動取得せず、本人が書き出したファイルを使う
 - UNESCOの写真は使わない（データに `main_image_url` などが入っているが、変換時に落とす）。写真はWikimedia Commonsから、作者、ライセンス、元ページを表示する。画像URLはAPIが返したものだけを使う
@@ -52,4 +51,4 @@
 - `data/LICENSE.md` 公開データのライセンス。コードはMIT（`LICENSE`）、写真は1枚ごと
 - `src/sw.js` 圏外用の保存。ビルド時に一覧を入れて `dist/sw.js` にする
 - `.github/workflows/deploy.yml` `main` へのpushでGitHub Pagesに公開する
-- `docs/` 仕様、計画、出典の記録（[docs/sources.md](docs/sources.md)）
+- `docs/` 出典の記録（[docs/sources.md](docs/sources.md)）と登録基準(vi)の補完の一覧
