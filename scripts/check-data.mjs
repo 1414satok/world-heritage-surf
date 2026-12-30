@@ -3,6 +3,7 @@ import { feature } from "topojson-client";
 import { geoContains, geoDistance } from "d3-geo";
 import countries from "i18n-iso-countries";
 import { createRequire } from "node:module";
+import { existsSync, readdirSync } from "node:fs";
 import { readJson } from "./lib.mjs";
 
 const EXPECTED = 1273, REGIONS = ["Asia and the Pacific", "Europe and North America", "Arab States", "Africa", "Latin America and the Caribbean"];
@@ -64,6 +65,10 @@ for (const [id, name] of [[688, "古都京都"], [1593, "百舌鳥・古市"], [
 if (has(1484, "Mietsu") < 0 || has(1484, "Mietsu") === has(1484, "Glover")) errors.push("明治日本の産業革命遺産で、三重津（佐賀）と長崎が分かれていない");
 notes.push(`複数の地点をもつ遺産: ${multi.length}件、地点は合わせて${multi.reduce((n, m) => n + m.places.length, 0)}か所`);
 note("距離の上限を50kmより広げてまとめた遺産", multi.filter((m) => m.limit > 50), (m) => `${m.id} ${m.nameJa}: ${m.limit}km、${m.places.length}か所`);
+
+const today = readJson("data/today.json");
+err("「今日」の予定に、照合済みの解説がない遺産がある", [...new Set(today.order)].filter((i) => !existsSync(`data/content/${i}.json`) || !readJson(`data/content/${i}.json`).checked).map((id) => ({ id, nameJa: "" })));
+err("照合済みなのに「今日」の予定にない（npm run build:today）", readdirSync("data/content").filter((f) => f.endsWith(".json") && readJson(`data/content/${f}`).checked && !today.order.includes(parseInt(f))).map((f) => ({ id: parseInt(f), nameJa: "" })));
 
 const tags = readJson("data/tags.json");
 err("タグの指す先がない、または1件だけ", tags.filter((t) => t.sites.length < 2 || t.sites.some((i) => !ids.has(i))), (t) => t.name);

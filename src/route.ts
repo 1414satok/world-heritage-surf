@@ -1,9 +1,9 @@
 import { useSyncExternalStore } from "react";
-export type Tab = "zukan" | "map";
+export type Tab = "today" | "surf" | "map" | "zukan";
 export type Route = { tab: Tab; id?: number };
 const parse = (): Route => {
-  const m = /^#\/(zukan|map)(?:\/(\d+))?$/.exec(location.hash);
-  return m ? { tab: m[1] as Tab, id: m[2] ? Number(m[2]) : undefined } : { tab: "zukan" };
+  const m = /^#\/(today|surf|map|zukan)(?:\/(\d+))?$/.exec(location.hash);
+  return m ? { tab: m[1] as Tab, id: m[2] ? Number(m[2]) : undefined } : { tab: "today" };
 };
 let current = parse();
 const subs = new Set<() => void>();

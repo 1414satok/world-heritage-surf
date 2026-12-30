@@ -36,13 +36,15 @@
 - `npm run build:public` 配信用の `public/data/` を作る（`dev` と `build` の前に自動で動く）
 - `node scripts/search-commons.mjs "検索語"` または `"Category:名前"` 代わりの写真を探す
 - `npm run check:data` データ検証
+- `npm run build:places` 地図の地点 `data/places.json` を作り直す（個別指定は `data/place-overrides.json`）
+- `npm run build:today` 「今日」の予定 `data/today.json` を組み直す。**照合済みの解説を増やしたら必ず動かす**。今日から7日先までは変わらない
 - `npm run check:content` 解説の字数と形式の検査
 - `node scripts/fetch-sources.mjs <ID> ...` 解説の資料を `data/raw/sources/` に集める
 - 写真の確認ページ: `npm run dev` のあと末尾に `review/`。保存先は `data/overrides.json`
 
 ## フォルダ構成
 
-- `src/` アプリ本体（Vite + React + TypeScript）。`Zukan` 図鑑、`MapView` 地図、`DetailView` 詳細、`store` 端末内の記録、`filter` 絞り込みと検索
+- `src/` アプリ本体（Vite + React + TypeScript）。`Today` 今日、`Surf` サーフィン、`Zukan` 図鑑、`MapView` 地図、`DetailView` 詳細、`store` 端末内の記録、`filter` 絞り込みと検索、`order` 似た遺産が続かない並び、`places` 地点とピンのまとめ
 - `data/locations.json` 座標がない遺産の代表地点。`data/yomi.json` 検索用の読み
 - `mock/` 見た目の2案。本番ビルドには入らない
 - `scripts/` データの取得と変換

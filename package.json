@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "build:data": "node scripts/build-data.mjs",
     "build:places": "node scripts/build-places.mjs",
+    "build:today": "node scripts/build-today.mjs",
     "check:data": "node scripts/check-data.mjs",
     "build:public": "node scripts/build-public.mjs",
     "predev": "npm run -s build:public",

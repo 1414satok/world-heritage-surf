@@ -42,6 +42,31 @@ ul { list-style: none; padding: 0; }
 .map-tools { gap: 6px; } .map-tools button { padding: 0 11px; }
 .shape { flex: none; vertical-align: -2px; }
 
+/* 今日 */
+.today { height: 100%; overflow-y: auto; overscroll-behavior: contain; } .today .hero { height: calc(100% - 56px); }
+.date { position: absolute; top: env(safe-area-inset-top); left: 4px; right: 12px; display: flex; align-items: center; color: #fff; z-index: 1; min-height: 56px; text-shadow: 0 1px 6px #000a; }
+.date h1 { font-size: 17px; } .date button { width: 48px; display: grid; place-items: center; } .date button:disabled { opacity: .35; } .date .date-now { width: auto; margin-left: auto; padding: 0 16px; border-radius: 22px; background: #0009; font-weight: 700; }
+.today h2 { font-size: 20px; margin: 34px 0 10px; } .today article { margin-top: 16px; } .more { margin-top: 34px; }
+.today .over h2, .surf .over h2 { font-size: clamp(26px, 8.500vw, 40px); font-weight: 800; margin: 0 0 6px; }
+
+/* サーフィン */
+.surf { height: 100%; position: relative; background: #000; color: #fff; }
+.surf-scroll { height: 100%; overflow-y: auto; scroll-snap-type: y mandatory; overscroll-behavior: contain; scrollbar-width: none; }
+.surf section { height: 100%; position: relative; overflow: hidden; scroll-snap-align: start; scroll-snap-stop: always; }
+.surf section::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(#0008, #0000 18%, #0000 42%, #000a 68%, #000d); }
+.surf .over { inset: auto 84px 14px 20px; } .surf .over h2 { font-size: clamp(23px, 7vw, 32px); } .surf .over .hook { font-size: 17px; line-height: 1.65; margin: 0 0 10px; word-break: auto-phrase; } .surf .over p { font-size: 14px; }
+.surf .over .credit { font-size: 12px; line-height: 1.6; color: #fffc; margin-top: 8px; }
+.surf-go { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; } .surf-go button { padding: 0 16px; border-radius: 22px; background: #fff; color: #10181b; font-weight: 700; text-align: left; line-height: 1.4; } .surf-go .tag { background: #0007; color: #fff; font-weight: 400; box-shadow: inset 0 0 0 1px #fff8; }
+.surf .marks { position: absolute; right: 6px; bottom: 20px; flex-direction: column; gap: 10px; z-index: 1; text-shadow: 0 1px 5px #000; }
+.surf .marks button { flex-direction: column; justify-content: center; gap: 2px; width: 72px; font-size: 12px; } .surf .marks [aria-pressed=true] svg { color: #ff7480; }
+.surf-top { position: absolute; inset: calc(6px + env(safe-area-inset-top)) 10px auto; display: flex; justify-content: space-between; gap: 10px; z-index: 2; pointer-events: none; }
+.surf-top button { pointer-events: auto; display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 48px; min-height: 48px; padding: 0 12px; border-radius: 24px; background: #0009; color: #fff; } .surf-top [aria-pressed=true] { box-shadow: inset 0 0 0 2px #fff; font-weight: 700; }
+.surf-name { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.surf-theme { min-width: 0; padding-left: 18px !important; font-weight: 700; } .surf-theme span { line-height: 1.35; text-align: left; } .surf-theme small { font-size: 13px; font-weight: 400; }
+.surf .surf-end { display: grid; place-content: center; justify-items: center; gap: 18px; padding: 24px; text-align: center; } .surf-end::after { display: none; } .surf-end .main { position: relative; background: #fff; color: #10181b; }
+.surf .sheet { color: var(--ink); }
+.tabs.dark { background: #000; color-scheme: dark; }
+
 /* 図鑑 */
 .zukan-head { padding: 10px 0 8px; }
 .title { display: flex; justify-content: space-between; align-items: center; }
@@ -103,6 +128,7 @@ ul { list-style: none; padding: 0; }
 .notice { background: var(--soft); border-radius: 12px; padding: 16px; display: grid; gap: 12px; justify-items: start; }
 @media (min-width: 900px) {
   .detail { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .hero { position: sticky; top: 0; height: 100dvh; }
+  .today { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .today .hero { height: calc(100dvh - 54px - env(safe-area-inset-bottom)); align-self: start; } .surf .over { right: 120px; max-width: 640px; }
   .detail-body { padding: 32px 44px 60px; margin: 0; } .grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 28px 18px; } .scroll { padding-inline: 32px; }
   .tools button, .sort { flex: 0 0 auto; }
 }
