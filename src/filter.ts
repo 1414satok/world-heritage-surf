@@ -12,7 +12,7 @@ export function applyFilter(d: Data, f: Filter, rec: Records): Site[] {
   const from = Number(f.from) || 0, to = Number(f.to) || 9999, [lo, hi] = from > to ? [to, from] : [from, to];
   const tag = f.tag ? d.tags.findIndex((t) => t[1] === f.tag) : -1;
   return d.sites.filter((s) => (!f.tag || !!s.tg?.includes(tag)) && (!f.cat.length || f.cat.includes(s.k)) && f.crit.every((c) => s.cr.includes(c))
-    && (!f.region || s.r === f.region) && (!f.country || s.c.includes(f.country)) && s.y >= lo && s.y <= hi && (!f.danger || s.d)
+    && (!f.region || s.r.includes(f.region)) && (!f.country || s.c.includes(f.country)) && s.y >= lo && s.y <= hi && (!f.danger || s.d)
     && (!f.show || (f.show === "unseen" ? !rec.seen[s.id] : !!rec[f.show][s.id])));
 }
 export function search(list: Site[], q: string) {

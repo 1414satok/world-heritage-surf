@@ -45,3 +45,14 @@ User-Agentは `world-heritage-surf/0.1 (+https://github.com/1414satok)`。2026-1
 | 日本語版Wikipedia（公式API） | 地域別の「世界遺産の一覧」から日本語名、写真の候補、登録基準の照合。記事は解説を書くときの資料とし、文は写さない | CC BY-SA 4.0 |
 | 英語版Wikipedia（公式API） | 記事の代表画像（写真の候補） | CC BY-SA 4.0 |
 | Wikimedia Commons（imageinfo / extmetadata） | 写真のURL、作者、ライセンス | 1枚ごとに異なる |
+
+## 地図の地点（data/places.json）
+
+`npm run build:places` で作る。構成資産を、端から端までが50km以内のまとまりに分け、30を超える遺産は距離を広げる。分け方と名前の個別指定は `data/place-overrides.json`。
+
+| 出典 | 使い方 | ライセンス |
+|---|---|---|
+| UNESCO whc001 の `components_list` | 構成資産の名前と座標。868と1567を除く全件 | CC BY-SA 4.0 |
+| Wikidata（P757とP625） | 868の構成資産の座標、構成資産の日本語名 | CC0 |
+| フランス語版Wikipedia「Sites funéraires et mémoriels de la Première Guerre mondiale (Front Ouest)」 | 1567の構成資産の座標 | CC BY-SA 4.0 |
+| [Natural Earth](https://www.naturalearthdata.com/) 1:10m（populated places、admin 1 states/provinces） | 地点に付ける町、州、県の日本語名 | パブリックドメイン |

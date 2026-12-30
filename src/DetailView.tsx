@@ -55,7 +55,7 @@ export function DetailView({ s, data, onTag }: { s: Site; data: Data; onTag: (ta
         <dl>
           <dt>英語名</dt><dd lang="en">{s.en}</dd>
           <dt>国</dt><dd>{where}</dd>
-          <dt>地域</dt><dd>{REGION[s.r]}</dd>
+          <dt>地域</dt><dd>{s.r.map((r) => REGION[r]).join("、")}</dd>
           <dt>種別</dt><dd><Shape k={s.k} /> {CATEGORY[s.k]}{s.d && <strong className="danger">危機遺産</strong>}</dd>
           <dt>登録年</dt><dd>{s.y}年{!!d?.extensions.length && `（${d.extensions.join("年、")}年に拡張または変更）`}</dd>
         </dl>

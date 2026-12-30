@@ -2,7 +2,7 @@ import type { Fit } from "./photoFit";
 
 export type Category = "cultural" | "natural" | "mixed";
 export type Site = {
-  id: number; ja: string; yo?: string; en: string; c: string[]; cn?: string; r: string; k: Category; cr: string[]; y: number; d?: 1;
+  id: number; ja: string; yo?: string; en: string; c: string[]; cn?: string; r: string[]; k: Category; cr: string[]; y: number; d?: 1;
   lat: number | null; lng: number | null; tg?: number[]; t?: string; f?: Fit; o?: string; key: string;
 };
 export type Photo = { thumbUrl: string; largeUrl: string; pageUrl: string; author: string; license: string; licenseUrl?: string; fit: Fit; focus?: string };

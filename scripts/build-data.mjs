@@ -61,6 +61,10 @@ const cand = await candidates();
 const extra = Object.values(overrides).map((o) => o.photo).filter(Boolean);
 const info = await imageInfo([...cand.values()].flatMap((m) => [...m.keys()]));
 const extraInfo = await imageInfo(extra.filter((f) => !info.has(f)));
+// 地域: 元データは1件に1つしかないので、登録国の地域をすべて持たせる。国の地域は、1か国だけで登録された遺産から決める
+const REGION_OF = { MK: "Europe and North America", MD: "Europe and North America", GN: "Africa", ZM: "Africa", LS: "Africa", TG: "Africa" }; // 1か国だけの遺産がない国
+for (const s of unesco) if (s.iso_codes?.length === 1) REGION_OF[s.iso_codes[0]] ??= s.region;
+const regions = (s) => ((s.iso_codes?.length ?? 0) > 1 ? [...new Set(s.iso_codes.map((c) => REGION_OF[c]))].sort() : [s.region]);
 const sites = [], review = [];
 for (const s of unesco) {
   const o = overrides[s.id] ?? {}, it = items.get(s.id)[0], jw = jawiki.get(s.id), c = criteria(s), rep = LOCATIONS[s.id], loc = location(s) ?? rep;
@@ -88,7 +92,7 @@ for (const s of unesco) {
   sites.push({ id: s.id, nameEn: s.name_en, nameJa: nameJa ?? s.name_en,
     nameJaSource: o.nameJa ? (o.nameJaSource ?? "textbook") : jw?.names[0] ? "wikipedia" : it.ja ? "wikidata" : null,
     countries: s.iso_codes ?? [], ...(s.iso_codes ? {} : { countryNote: s.states_names.join(", ") }),
-    region: s.region, category: s.category.toLowerCase(), criteria: c.list, ...(c.add ? { criteriaAdded: { criterion: "vi", basis: c.basis } } : {}), yearInscribed: year,
+    regions: regions(s), category: s.category.toLowerCase(), criteria: c.list, ...(c.add ? { criteriaAdded: { criterion: "vi", basis: c.basis } } : {}), yearInscribed: year,
     extensions: [...new Set(years.filter((y) => y !== year))].sort(), inDanger: String(s.danger) === "true",
     lat: loc?.lat ?? null, lng: loc?.lng ?? null, ...(rep && loc === rep ? { locationNote: { name: rep.name, basis: rep.basis, sources: rep.sources } } : {}), photos: photo ? [photo] : [],
     links: { unesco: `https://whc.unesco.org/en/list/${s.id}`, ...(it.jaArticle ? { wikipediaJa: `https://ja.wikipedia.org/wiki/${encodeURIComponent(it.jaArticle)}` } : {}) },

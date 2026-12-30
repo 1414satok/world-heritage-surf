@@ -25,8 +25,9 @@ export function RecordSheet({ data, onClose, openAbout }: { data: Data; onClose:
     <Sheet title="記録" onClose={onClose}>
       <h3>見た遺産</h3>
       <ul className="regions">{Object.entries(REGION).map(([r, l]) => {
-        const all = data.sites.filter((s) => s.r === r), seen = all.filter((s) => rec.seen[s.id]).length;
+        const all = data.sites.filter((s) => s.r.includes(r)), seen = all.filter((s) => rec.seen[s.id]).length;
         return <li key={r}><span>{l}</span><span>{seen} / {all.length}</span><progress value={seen} max={all.length} aria-label={`${l}で見た件数`} /></li>; })}</ul>
+      <p>複数の地域にまたがる遺産は、それぞれの地域で数えています。</p>
       <p>お気に入り {n("fav")}件、行った {n("been")}件、行きたい {n("want")}件</p>
       <h3>書き出しと読み込み</h3>
       <p>記録はこの端末の中だけにあります。機種変更の前や、ときどきの控えに書き出してください。読み込むと、今の記録に足されます。</p>
