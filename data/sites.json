@@ -345,7 +345,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "w": 6000,
     "h": 4000,
-    "fit": "cover"
+    "fit": "contain"
    }
   ],
   "links": {
@@ -2954,7 +2954,8 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "w": 1519,
     "h": 1044,
-    "fit": "cover"
+    "fit": "contain",
+    "focus": "84% 30%"
    }
   ],
   "links": {
@@ -3186,7 +3187,7 @@
     "license": "Public domain",
     "w": 1687,
     "h": 1106,
-    "fit": "cover"
+    "fit": "contain"
    }
   ],
   "links": {
@@ -3727,13 +3728,14 @@
   "lng": 35.23167,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jerusalem_Oesterreichisches_Hospiz_2.JPG/500px-Jerusalem_Oesterreichisches_Hospiz_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Jerusalem_Oesterreichisches_Hospiz_2.JPG/1920px-Jerusalem_Oesterreichisches_Hospiz_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jerusalem_Oesterreichisches_Hospiz_2.JPG",
-    "author": "Berthold Werner",
-    "license": "Public domain",
-    "w": 3872,
-    "h": 2592,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Old_City_of_Jerusalem_and_its_Walls-108369.jpg/500px-Old_City_of_Jerusalem_and_its_Walls-108369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Old_City_of_Jerusalem_and_its_Walls-108369.jpg/1920px-Old_City_of_Jerusalem_and_its_Walls-108369.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_City_of_Jerusalem_and_its_Walls-108369.jpg",
+    "author": "Leila Maziz",
+    "license": "CC BY-SA 3.0 igo",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+    "w": 3072,
+    "h": 2304,
     "fit": "cover"
    }
   ],
@@ -3813,7 +3815,7 @@
     "license": "Public domain",
     "w": 1400,
     "h": 1033,
-    "fit": "cover"
+    "fit": "contain"
    }
   ],
   "links": {
@@ -7002,7 +7004,8 @@
     "licenseUrl": "http://www.gnu.org/licenses/gpl.html",
     "w": 615,
     "h": 461,
-    "fit": "contain"
+    "fit": "contain",
+    "focus": "93% 40%"
    }
   ],
   "links": {
@@ -9241,7 +9244,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "w": 2999,
     "h": 2244,
-    "fit": "cover"
+    "fit": "contain"
    }
   ],
   "links": {
@@ -12388,7 +12391,8 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "w": 1280,
     "h": 960,
-    "fit": "contain"
+    "fit": "contain",
+    "focus": "68% 58%"
    }
   ],
   "links": {
@@ -14610,7 +14614,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "w": 1536,
     "h": 2048,
-    "fit": "cover"
+    "fit": "contain"
    }
   ],
   "links": {
@@ -15028,15 +15032,16 @@
   "lng": 80.64917,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Dambulla-buddha.jpg/500px-Dambulla-buddha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Dambulla-buddha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dambulla-buddha.jpg",
-    "author": "Lankapic",
-    "license": "CC BY 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-    "w": 1500,
-    "h": 1125,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dambulla-temple_daurat1.jpg/500px-Dambulla-temple_daurat1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Dambulla-temple_daurat1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dambulla-temple_daurat1.jpg",
+    "author": "No machine-readable author provided. Jolle~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "w": 1600,
+    "h": 1200,
+    "fit": "cover",
+    "focus": "42% 39%"
    }
   ],
   "links": {
@@ -15104,14 +15109,14 @@
   "lng": 3.06028,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fonds_Andr%C3%A9_Raymond_%281925-2011%29_-_Alg%C3%A9rie_-_Alger_-_Vue_surplombante_sur_les_toits_de_la_ville_%28M%C3%A9diHAL_4106832%29.jpg/500px-Fonds_Andr%C3%A9_Raymond_%281925-2011%29_-_Alg%C3%A9rie_-_Alger_-_Vue_surplombante_sur_les_toits_de_la_ville_%28M%C3%A9diHAL_4106832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Fonds_Andr%C3%A9_Raymond_%281925-2011%29_-_Alg%C3%A9rie_-_Alger_-_Vue_surplombante_sur_les_toits_de_la_ville_%28M%C3%A9diHAL_4106832%29.jpg/1920px-Fonds_Andr%C3%A9_Raymond_%281925-2011%29_-_Alg%C3%A9rie_-_Alger_-_Vue_surplombante_sur_les_toits_de_la_ville_%28M%C3%A9diHAL_4106832%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fonds_Andr%C3%A9_Raymond_(1925-2011)_-_Alg%C3%A9rie_-_Alger_-_Vue_surplombante_sur_les_toits_de_la_ville_(M%C3%A9diHAL_4106832).jpg",
-    "author": "Maison Méditerranéenne Des Sciences de l'Homme Phonothèque, André Raymond",
-    "license": "Licence Ouverte",
-    "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
-    "w": 3224,
-    "h": 2040,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AlgerCasbah.jpg/500px-AlgerCasbah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/AlgerCasbah.jpg/1920px-AlgerCasbah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:AlgerCasbah.jpg",
+    "author": "toufik Lerari",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "w": 3744,
+    "h": 5188,
     "fit": "cover"
    }
   ],
@@ -15454,13 +15459,14 @@
   "lng": 73.5,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Heard.jpg/500px-Heard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Heard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heard.jpg",
-    "author": "NOAA",
-    "license": "Public domain",
-    "w": 1824,
-    "h": 1216,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Heard_Island_%28cropped%29.jpg/500px-Heard_Island_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Heard_Island_%28cropped%29.jpg/1920px-Heard_Island_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heard_Island_(cropped).jpg",
+    "author": "Tristannew (original) Derivative: SHB2000 (cropped)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 4127,
+    "h": 2092,
     "fit": "cover"
    }
   ],
@@ -15920,14 +15926,13 @@
   "lng": 110.81667,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sangiran_17-02.JPG/500px-Sangiran_17-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sangiran_17-02.JPG/1920px-Sangiran_17-02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sangiran_17-02.JPG",
-    "author": "Gerbil",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "w": 2420,
-    "h": 1700,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Java_Man_Statue_at_the_Sangiran_Early_Man_Site.jpg/500px-Java_Man_Statue_at_the_Sangiran_Early_Man_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Java_Man_Statue_at_the_Sangiran_Early_Man_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Java_Man_Statue_at_the_Sangiran_Early_Man_Site.jpg",
+    "author": "Ministry of Culture (Indonesia)",
+    "license": "Public domain",
+    "w": 1500,
+    "h": 1125,
     "fit": "cover"
    }
   ],
@@ -16115,15 +16120,14 @@
   "lng": 40.73583,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Beach_cleaning.jpg/500px-Beach_cleaning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Beach_cleaning.jpg/1920px-Beach_cleaning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Beach_cleaning.jpg",
-    "author": "Rosino",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "w": 2963,
-    "h": 2223,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ilha_de_Mo%C3%A7ambique.jpg/500px-Ilha_de_Mo%C3%A7ambique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ilha_de_Mo%C3%A7ambique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ilha_de_Mo%C3%A7ambique.jpg",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "w": 600,
+    "h": 450,
+    "fit": "contain"
    }
   ],
   "links": {
@@ -16427,15 +16431,16 @@
   "lng": 119.48944,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Komodo-dragon-1.jpg/500px-Komodo-dragon-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Komodo-dragon-1.jpg/1920px-Komodo-dragon-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Komodo-dragon-1.jpg",
-    "author": "Thomas Hirsch",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 2272,
-    "h": 1704,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Komodo_dragon_%28Varanus_komodoensis%29.jpg/500px-Komodo_dragon_%28Varanus_komodoensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Komodo_dragon_%28Varanus_komodoensis%29.jpg/1920px-Komodo_dragon_%28Varanus_komodoensis%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Komodo_dragon_(Varanus_komodoensis).jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 3670,
+    "h": 2895,
+    "fit": "cover",
+    "focus": "70% 35%"
    }
   ],
   "links": {
@@ -24808,15 +24813,15 @@
   "lng": 62.1341,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Merv_City_Walls_%2810%29_%2844747325714%29.jpg/500px-Merv_City_Walls_%2810%29_%2844747325714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Merv_City_Walls_%2810%29_%2844747325714%29.jpg/1920px-Merv_City_Walls_%2810%29_%2844747325714%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Merv_City_Walls_(10)_(44747325714).jpg",
-    "author": "Hans Birger Nilsen",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Merv_%283892631650%29.jpg/500px-Merv_%283892631650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Merv_%283892631650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Merv_(3892631650).jpg",
+    "author": "Peretz Partensky from San Francisco, USA",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "w": 3203,
-    "h": 2167,
-    "fit": "cover"
+    "w": 1200,
+    "h": 900,
+    "fit": "contain"
    }
   ],
   "links": {
@@ -31390,12 +31395,12 @@
   "lng": 164.56639,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Costa_de_Numea.jpg/500px-Costa_de_Numea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Costa_de_Numea.jpg/1920px-Costa_de_Numea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Costa_de_Numea.jpg",
-    "author": "Brewbooks",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Arrecife_de_Numea1.jpg/500px-Arrecife_de_Numea1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Arrecife_de_Numea1.jpg/1920px-Arrecife_de_Numea1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Arrecife_de_Numea1.jpg",
+    "author": "Breebooks",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "w": 2592,
     "h": 1944,
     "fit": "cover"
@@ -34273,15 +34278,16 @@
   "lng": 94.15806,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Putorana5.jpg/500px-Putorana5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Putorana5.jpg/1920px-Putorana5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Putorana5.jpg",
-    "author": "Vitaly Repin",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "w": 3000,
-    "h": 2000,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D0%A2%D0%B8%D1%88%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%94%D1%8E%D0%BF%D0%BA%D1%83%D0%BD.jpg/500px-%D0%A2%D0%B8%D1%88%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%94%D1%8E%D0%BF%D0%BA%D1%83%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D0%A2%D0%B8%D1%88%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%94%D1%8E%D0%BF%D0%BA%D1%83%D0%BD.jpg/1920px-%D0%A2%D0%B8%D1%88%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%94%D1%8E%D0%BF%D0%BA%D1%83%D0%BD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%88%D0%B8%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%94%D1%8E%D0%BF%D0%BA%D1%83%D0%BD.jpg",
+    "author": "Александр Лещёнок",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 6317,
+    "h": 2976,
+    "fit": "cover",
+    "focus": "59% 31%"
    }
   ],
   "links": {
@@ -34437,7 +34443,7 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "w": 5700,
     "h": 2960,
-    "fit": "contain"
+    "fit": "cover"
    }
   ],
   "links": {
@@ -37087,13 +37093,13 @@
   "lng": 165.38056,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Bikini_beach_area.jpg/500px-Bikini_beach_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Bikini_beach_area.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bikini_beach_area.jpg",
-    "author": "TTPI(Trust Territory of the Pacific Islands) Headquarters",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bikini_Atoll_2001-01-14%2C_Landsat_7_ETM%2B%2C_bands_3-2-1-8.png/500px-Bikini_Atoll_2001-01-14%2C_Landsat_7_ETM%2B%2C_bands_3-2-1-8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Bikini_Atoll_2001-01-14%2C_Landsat_7_ETM%2B%2C_bands_3-2-1-8.png/1920px-Bikini_Atoll_2001-01-14%2C_Landsat_7_ETM%2B%2C_bands_3-2-1-8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bikini_Atoll_2001-01-14,_Landsat_7_ETM%2B,_bands_3-2-1-8.png",
+    "author": "NASA",
     "license": "Public domain",
-    "w": 608,
-    "h": 409,
+    "w": 3063,
+    "h": 1944,
     "fit": "contain"
    }
   ],
@@ -40961,14 +40967,14 @@
   "lng": 23.27878,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Parcul_coloanei_infinitului.jpg/500px-Parcul_coloanei_infinitului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Parcul_coloanei_infinitului.jpg/1920px-Parcul_coloanei_infinitului.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Parcul_coloanei_infinitului.jpg",
-    "author": "Korinna",
-    "license": "CC BY-SA 3.0 ro",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/ro/deed.en",
-    "w": 7152,
-    "h": 5368,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/T%C3%A2rgu_Jiu.jpg/500px-T%C3%A2rgu_Jiu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/T%C3%A2rgu_Jiu.jpg/1920px-T%C3%A2rgu_Jiu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:T%C3%A2rgu_Jiu.jpg",
+    "author": "Igor Trklja",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "w": 2654,
+    "h": 1832,
     "fit": "cover"
    }
   ],
@@ -42210,7 +42216,7 @@
     "license": "Public domain",
     "w": 1406,
     "h": 936,
-    "fit": "contain"
+    "fit": "cover"
    }
   ],
   "links": {
@@ -42751,14 +42757,16 @@
   "lng": 130.42806,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Okinoshima_aerial01.jpg/500px-Okinoshima_aerial01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Okinoshima_aerial01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Okinoshima_aerial01.jpg",
-    "author": "Ministry of Land, Infrastructure, Transport and Tourism",
-    "license": "Attribution",
-    "w": 1500,
-    "h": 1400,
-    "fit": "cover"
+    "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/World_Heritage_Okitsumiya%2C_Okinoshima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/World_Heritage_Okitsumiya%2C_Okinoshima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:World_Heritage_Okitsumiya,_Okinoshima.jpg",
+    "author": "Indiana jo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 480,
+    "h": 640,
+    "fit": "cover",
+    "focus": "16% 44%"
    }
   ],
   "links": {
@@ -43631,14 +43639,14 @@
   "lng": 49.59054,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jabal_Al_Qara_Cave_-_Al_Hassa%2C_Saudi_Arabia_%E0%B4%9C%E0%B4%AC%E0%B5%BD_%E0%B4%85%E0%B5%BD_%E0%B4%96%E0%B4%BE%E0%B4%B1_%E0%B4%97%E0%B5%81%E0%B4%B9%2C_%E0%B4%85%E0%B5%BD_%E0%B4%B9%E0%B4%B8%2C_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B1%E0%B5%87%E0%B4%AC%E0%B5%8D%E0%B4%AF_13.JPG/500px-Jabal_Al_Qara_Cave_-_Al_Hassa%2C_Saudi_Arabia_%E0%B4%9C%E0%B4%AC%E0%B5%BD_%E0%B4%85%E0%B5%BD_%E0%B4%96%E0%B4%BE%E0%B4%B1_%E0%B4%97%E0%B5%81%E0%B4%B9%2C_%E0%B4%85%E0%B5%BD_%E0%B4%B9%E0%B4%B8%2C_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B1%E0%B5%87%E0%B4%AC%E0%B5%8D%E0%B4%AF_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jabal_Al_Qara_Cave_-_Al_Hassa%2C_Saudi_Arabia_%E0%B4%9C%E0%B4%AC%E0%B5%BD_%E0%B4%85%E0%B5%BD_%E0%B4%96%E0%B4%BE%E0%B4%B1_%E0%B4%97%E0%B5%81%E0%B4%B9%2C_%E0%B4%85%E0%B5%BD_%E0%B4%B9%E0%B4%B8%2C_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B1%E0%B5%87%E0%B4%AC%E0%B5%8D%E0%B4%AF_13.JPG/1920px-Jabal_Al_Qara_Cave_-_Al_Hassa%2C_Saudi_Arabia_%E0%B4%9C%E0%B4%AC%E0%B5%BD_%E0%B4%85%E0%B5%BD_%E0%B4%96%E0%B4%BE%E0%B4%B1_%E0%B4%97%E0%B5%81%E0%B4%B9%2C_%E0%B4%85%E0%B5%BD_%E0%B4%B9%E0%B4%B8%2C_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B1%E0%B5%87%E0%B4%AC%E0%B5%8D%E0%B4%AF_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jabal_Al_Qara_Cave_-_Al_Hassa,_Saudi_Arabia_%E0%B4%9C%E0%B4%AC%E0%B5%BD_%E0%B4%85%E0%B5%BD_%E0%B4%96%E0%B4%BE%E0%B4%B1_%E0%B4%97%E0%B5%81%E0%B4%B9,_%E0%B4%85%E0%B5%BD_%E0%B4%B9%E0%B4%B8,_%E0%B4%B8%E0%B5%97%E0%B4%A6%E0%B4%BF_%E0%B4%85%E0%B4%B1%E0%B5%87%E0%B4%AC%E0%B5%8D%E0%B4%AF_13.JPG",
-    "author": "കാക്കര",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "w": 3648,
-    "h": 2736,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Hasa_Cave.jpg/500px-Al_Hasa_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Al_Hasa_Cave.jpg/1920px-Al_Hasa_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Hasa_Cave.jpg",
+    "author": "Aqeel Khalid",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 4160,
+    "h": 3120,
     "fit": "cover"
    }
   ],
@@ -44055,15 +44063,14 @@
   "lng": 31.01389,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Banded_Iron_Formation_Barberton.jpg/500px-Banded_Iron_Formation_Barberton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Banded_Iron_Formation_Barberton.jpg/1920px-Banded_Iron_Formation_Barberton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Banded_Iron_Formation_Barberton.jpg",
-    "author": "Woudloper",
-    "license": "CC BY-SA 1.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
-    "w": 2732,
-    "h": 1608,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Barberton_oli_202169_lrg.jpg/500px-Barberton_oli_202169_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Barberton_oli_202169_lrg.jpg/1920px-Barberton_oli_202169_lrg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Barberton_oli_202169_lrg.jpg",
+    "author": "NASA Earth Observatory",
+    "license": "Public domain",
+    "w": 3084,
+    "h": 3133,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -44362,15 +44369,15 @@
   "lng": 30.09367,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nyamata_Memorial_Site_13.jpg/500px-Nyamata_Memorial_Site_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Nyamata_Memorial_Site_13.jpg/1920px-Nyamata_Memorial_Site_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Nyamata_Memorial_Site_13.jpg",
-    "author": "Fanny Schertzer",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 3008,
-    "h": 2000,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg/500px-Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg/1920px-Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rwanda_genocide_memorial,_St_John%27s_Gardens.jpg",
+    "author": "Rodhullandemu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 4512,
+    "h": 3324,
+    "fit": "contain"
    }
   ],
   "links": {
@@ -44983,15 +44990,16 @@
   "lng": 121.14167,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Seashore_for_Bohai_at_Laolongtou_Site.jpg/500px-Seashore_for_Bohai_at_Laolongtou_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Seashore_for_Bohai_at_Laolongtou_Site.jpg/1920px-Seashore_for_Bohai_at_Laolongtou_Site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Seashore_for_Bohai_at_Laolongtou_Site.jpg",
-    "author": "PQ77wd",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "w": 4608,
-    "h": 3456,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bird_6223_%2825254809252%29.jpg/500px-Bird_6223_%2825254809252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Bird_6223_%2825254809252%29.jpg/1920px-Bird_6223_%2825254809252%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bird_6223_(25254809252).jpg",
+    "author": "LiCheng Shih",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "w": 6016,
+    "h": 4016,
+    "fit": "cover",
+    "focus": "37% 62%"
    }
   ],
   "links": {
@@ -45024,14 +45032,14 @@
   "lng": 14.55069,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Oberranna_%28Burgus-1%29.JPG/500px-Oberranna_%28Burgus-1%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Oberranna_%28Burgus-1%29.JPG/1920px-Oberranna_%28Burgus-1%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Oberranna_(Burgus-1).JPG",
-    "author": "Luckyprof",
-    "license": "CC BY-SA 3.0 at",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
-    "w": 2560,
-    "h": 1920,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/I%C5%BEa-Le%C3%A1nyv%C3%A1r_-_Roman_fort_-_archaeological_excavation_2008.jpg/500px-I%C5%BEa-Le%C3%A1nyv%C3%A1r_-_Roman_fort_-_archaeological_excavation_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/I%C5%BEa-Le%C3%A1nyv%C3%A1r_-_Roman_fort_-_archaeological_excavation_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:I%C5%BEa-Le%C3%A1nyv%C3%A1r_-_Roman_fort_-_archaeological_excavation_2008.jpg",
+    "author": "Szeder László",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 1600,
+    "h": 1200,
     "fit": "cover"
    }
   ],
@@ -48313,7 +48321,8 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "w": 1926,
     "h": 1282,
-    "fit": "cover"
+    "fit": "cover",
+    "focus": "54% 51%"
    }
   ],
   "links": {
