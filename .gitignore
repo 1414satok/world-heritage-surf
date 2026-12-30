@@ -9,3 +9,6 @@ data/raw/
 
 # 確認ページ用に作り直せるもの
 data/build/
+
+# data/sites.json から作る配信用
+public/data/

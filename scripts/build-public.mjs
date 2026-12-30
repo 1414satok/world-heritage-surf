@@ -1,0 +1,19 @@
+// data/sites.json から、アプリが読む軽い一覧と詳細（16分割）を public/data/ に作る。
+import { rmSync } from "node:fs";
+import { readJson, writeJson } from "./lib.mjs";
+const sites = readJson("data/sites.json");
+// 国名はUNESCOの記載に合わせる。環境で表記が変わらないよう、ここで決めて配る
+const NAMES = { CD: "コンゴ民主共和国", CG: "コンゴ共和国", KP: "朝鮮民主主義人民共和国", MM: "ミャンマー", PS: "パレスチナ国", GB: "イギリス" };
+const ja = new Intl.DisplayNames("ja", { type: "region" }), en = new Intl.DisplayNames("en", { type: "region" });
+const codes = [...new Set(sites.flatMap((s) => s.countries))].sort();
+const countries = Object.fromEntries(codes.map((c) => [c, [NAMES[c] ?? ja.of(c), en.of(c)]]));
+const YOMI = readJson("data/yomi.json"); // 日本の遺産の読みと通称（検索用）
+const NOTE = { 148: "エルサレム（ヨルダンによる申請）" };
+rmSync("public/data", { recursive: true, force: true });
+writeJson("public/data/index.json", { countries, sites: sites.map((s) => { const p = s.photos[0]; return {
+  id: s.id, ja: s.nameJa, ...(YOMI[s.id] ? { yo: YOMI[s.id] } : {}), en: s.nameEn, c: s.countries, ...(s.countries.length ? {} : { cn: NOTE[s.id] ?? s.countryNote }),
+  r: s.region, k: s.category, cr: s.criteria, y: s.yearInscribed, ...(s.inDanger ? { d: 1 } : {}), lat: s.lat, lng: s.lng,
+  ...(p ? { t: p.thumbUrl, f: p.fit, ...(p.focus ? { o: p.focus } : {}) } : {}) }; }) });
+const parts = Array.from({ length: 16 }, () => ({}));
+for (const s of sites) parts[s.id % 16][s.id] = { nameJaSource: s.nameJaSource, extensions: s.extensions, criteriaAdded: s.criteriaAdded, locationNote: s.locationNote, photos: s.photos, links: s.links, content: s.content };
+parts.forEach((p, i) => writeJson(`public/data/detail-${i}.json`, p));

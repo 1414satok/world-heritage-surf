@@ -9,7 +9,10 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "build:data": "node scripts/build-data.mjs",
-    "check:data": "node scripts/check-data.mjs"
+    "check:data": "node scripts/check-data.mjs",
+    "build:public": "node scripts/build-public.mjs",
+    "predev": "npm run -s build:public",
+    "prebuild": "npm run -s build:public"
   },
   "dependencies": {
     "maplibre-gl": "^6.23.1",

@@ -33,12 +33,15 @@
 - `npm run typecheck` 型検査だけ
 - `node scripts/fetch-samples.mjs` → `node scripts/build-mock-data.mjs` 見本のデータを作り直す
 - `npm run build:data` 保存済みの元データと `data/overrides.json` から `data/sites.json` を作り直す（足りない分だけ取得する）
+- `npm run build:public` 配信用の `public/data/` を作る（`dev` と `build` の前に自動で動く）
+- `node scripts/search-commons.mjs "検索語"` または `"Category:名前"` 代わりの写真を探す
 - `npm run check:data` データ検証
 - 写真の確認ページ: `npm run dev` のあと末尾に `review/`。保存先は `data/overrides.json`
 
 ## フォルダ構成
 
-- `src/` アプリ本体（Vite + React + TypeScript）
+- `src/` アプリ本体（Vite + React + TypeScript）。`Zukan` 図鑑、`MapView` 地図、`DetailView` 詳細、`store` 端末内の記録、`filter` 絞り込みと検索
+- `data/locations.json` 座標がない遺産の代表地点。`data/yomi.json` 検索用の読み
 - `mock/` 見た目の2案。本番ビルドには入らない
 - `scripts/` データの取得と変換
 - `review/` 写真の確認ページ。開発中だけ使う

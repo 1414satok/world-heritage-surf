@@ -1,32 +1,50 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
+import { loadData, type Data } from "./data";
+import { DetailView } from "./DetailView";
+import { applyFilter, NO_FILTER, type Filter } from "./filter";
+import { FilterSheet } from "./FilterSheet";
+import { Icon } from "./icons";
+import { RecordSheet } from "./RecordSheet";
+import { openTab, useRoute, type Tab } from "./route";
+import { saveFailed, useRecords } from "./store";
+import { Zukan } from "./Zukan";
 
-const TABS = [
-  { id: "zukan", label: "図鑑" },
-  { id: "map", label: "地図" },
-] as const;
-type TabId = (typeof TABS)[number]["id"];
-
-const fromHash = (): TabId => (location.hash === "#/map" ? "map" : "zukan");
+const MapView = lazy(() => import("./MapView"));
+const TABS: [Tab, string][] = [["zukan", "図鑑"], ["map", "地図"]];
 
 export function App() {
-  const [tab, setTab] = useState<TabId>(fromHash);
-  useEffect(() => {
-    const onHash = () => setTab(fromHash());
-    addEventListener("hashchange", onHash);
-    return () => removeEventListener("hashchange", onHash);
-  }, []);
+  const [data, setData] = useState<Data>(), [error, setError] = useState(false);
+  const load = () => { setError(false); loadData().then(setData).catch(() => setError(true)); };
+  useEffect(load, []);
+  if (error) return <div className="start"><p>データを読み込めませんでした。</p><button className="main" onClick={load}>もう一度読み込む</button></div>;
+  return data ? <Main data={data} /> : <div className="start"><p>読み込んでいます</p></div>;
+}
 
+function Main({ data }: { data: Data }) {
+  const route = useRoute(), rec = useRecords();
+  const [filter, setFilter] = useState<Filter>(NO_FILTER), [sheet, setSheet] = useState<"filter" | "records">();
+  const [mapUsed, setMapUsed] = useState(route.tab === "map");
+  useEffect(() => { if (route.tab === "map") setMapUsed(true); }, [route.tab]);
+  // 印で絞っていないときは、印を付けても一覧を作り直さない
+  const marks = filter.show ? rec : null;
+  const list = useMemo(() => applyFilter(data, filter, rec), [data, filter, marks]);
+  const site = route.id != null ? data.byId.get(route.id) : undefined;
   return (
-    <>
-      <main>
-        <h1>{TABS.find((t) => t.id === tab)!.label}</h1>
-        <p>データを取り込むと、ここに表示されます。</p>
-      </main>
-      <nav aria-label="画面の切り替え">
-        {TABS.map((t) => (
-          <a key={t.id} href={`#/${t.id}`} aria-current={t.id === tab ? "page" : undefined}>{t.label}</a>
-        ))}
-      </nav>
-    </>
+    <div className="app">
+      <div className="app-main" inert={!!site}>
+        <div className="panels">
+          <div className={route.tab === "zukan" ? "tab" : "tab off"} inert={route.tab !== "zukan"}>
+            <Zukan data={data} list={list} filter={filter} setFilter={setFilter} openFilter={() => setSheet("filter")} openRecords={() => setSheet("records")} /></div>
+          {mapUsed && <div className={route.tab === "map" ? "tab" : "tab off"} inert={route.tab !== "map"}>
+            <Suspense fallback={<p className="start">地図を読み込んでいます</p>}><MapView data={data} list={list} filter={filter} setFilter={setFilter} openFilter={() => setSheet("filter")} active={route.tab === "map"} /></Suspense></div>}
+        </div>
+        <nav className="tabs" aria-label="画面の切り替え">{TABS.map(([t, l]) => (
+          <button key={t} aria-current={route.tab === t ? "page" : undefined} onClick={() => openTab(t)}><Icon n={t} />{l}</button>))}</nav>
+      </div>
+      {saveFailed() && <p className="save-error" role="alert">記録を保存できません。端末の空き容量や、プライベートブラウズを確かめてください。</p>}
+      {sheet === "filter" && <FilterSheet data={data} value={filter} set={setFilter} count={list.length} onClose={() => setSheet(undefined)} />}
+      {sheet === "records" && <RecordSheet data={data} onClose={() => setSheet(undefined)} />}
+      {site && <DetailView key={site.id} s={site} data={data} />}
+    </div>
   );
 }
