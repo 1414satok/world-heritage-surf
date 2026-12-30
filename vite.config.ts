@@ -1,5 +1,6 @@
 import { execFile } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 
@@ -40,5 +41,20 @@ const reviewApi = (): Plugin => ({
   },
 });
 
+/** ビルド後: 保存するファイルの一覧を入れた sw.js と、使っているソフトウェアの著作権表示を作る。 */
+const offline = (): Plugin => ({
+  name: "offline", apply: "build",
+  closeBundle() {
+    const pkgs = ["react", "react-dom", "scheduler", "maplibre-gl"];
+    writeFileSync("dist/licenses.txt", pkgs.map((p) => { const dir = `node_modules/${p}/`, f = readdirSync(dir).find((n) => /^licen[cs]e/i.test(n));
+      if (!f) throw new Error(`${p} のライセンス文がありません`);
+      return `${p} ${JSON.parse(readFileSync(dir + "package.json", "utf8")).version}\n\n${readFileSync(dir + f, "utf8").trim()}`; }).join(`\n\n${"-".repeat(72)}\n\n`) + "\n");
+    const files = (readdirSync("dist", { recursive: true, withFileTypes: true }).filter((d) => d.isFile()).map((d) => `${d.parentPath}/${d.name}`.replace(/^dist\//, ""))).filter((f) => f !== "sw.js" && !f.endsWith(".map")).sort();
+    const h = createHash("sha256"); for (const f of files) h.update(f).update(readFileSync("dist/" + f));
+    const src = readFileSync("src/sw.js", "utf8"); h.update(src);
+    writeFileSync("dist/sw.js", src.replace('"__VERSION__"', JSON.stringify(h.digest("hex").slice(0, 12))).replace("= __FILES__", "= " + JSON.stringify(files)));
+  },
+});
+
 // GitHub Pages は /world-heritage-surf/ の下で配信する
-export default defineConfig({ base: "/world-heritage-surf/", plugins: [react(), reviewApi()], worker: { format: "es" }, build: { chunkSizeWarningLimit: 1100 } });
+export default defineConfig({ base: "/world-heritage-surf/", plugins: [react(), reviewApi(), offline()], worker: { format: "es" }, build: { chunkSizeWarningLimit: 1100 } });

@@ -14,6 +14,7 @@
 
 ## 守ること
 
+- リポジトリは公開する前提。本名、実際のメールアドレス、Mac内のフォルダのパス、`data/raw/` の中身を、ファイルにもコミットにも入れない
 - サーバー、ログイン、有料サービス、APIキーは使わない
 - UNESCOの `/api/` とダウンロード用パスは robots.txt で禁止。自動取得せず、本人が書き出したファイルを使う
 - UNESCOの写真は使わない（データに `main_image_url` などが入っているが、変換時に落とす）。写真はWikimedia Commonsから、作者、ライセンス、元ページを表示する。画像URLはAPIが返したものだけを使う
@@ -48,5 +49,7 @@
 - `data/sites.json` 全件のデータ（生成物。手で直さず、`data/overrides.json` を直す）
 - `data/photo-notes.json` 写真を目で見た結果
 - `data/raw/` 取得した元データ。Git管理外
-- `data/LICENSE.md` 公開データのライセンス（コードとは別）
+- `data/LICENSE.md` 公開データのライセンス。コードはMIT（`LICENSE`）、写真は1枚ごと
+- `src/sw.js` 圏外用の保存。ビルド時に一覧を入れて `dist/sw.js` にする
+- `.github/workflows/deploy.yml` `main` へのpushでGitHub Pagesに公開する
 - `docs/` 仕様、計画、出典の記録（[docs/sources.md](docs/sources.md)）

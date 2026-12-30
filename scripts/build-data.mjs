@@ -100,7 +100,8 @@ writeJson("data/sites.json", sites, 1); writeJson("data/build/review.json", revi
 const NAME = { "unesco-text": "UNESCOの本文", wikidata: "Wikidata", jawiki: "日本語版Wikipediaの一覧" };
 const row = (e) => { const s = sites.find((x) => x.id === e.id); return `| ${e.id} | [${s.nameJa}](${s.links.unesco}) | ${s.criteria.join("、")} | ${e.viBasis.map((b) => NAME[b]).join("、")} |`; };
 const head = "| ID | 遺産（UNESCOのページ） | 登録基準 | (vi)がある出典 |\n|---|---|---|---|\n";
-const added = review.filter((e) => e.viBasis.length >= 2), single = review.filter((e) => e.viBasis.length === 1);
-writeFileSync("docs/criteria-vi.md", `# 登録基準(vi)の補完\n\n\`npm run build:data\` が作る一覧。手で直さない。\n\nUNESCOの書き出しデータ（whc001）には(vi)が1件もないため、3つの出典のうち2つ以上に(vi)がある遺産に補った。データでは \`criteriaAdded\` に印と根拠を残し、アプリでは「補完」と表示する。\n\n## 確認が必要: 1つの出典にしかなく、加えなかった遺産（${single.length}件）\n\n${head}${single.map(row).join("\n")}\n\n## 補った遺産（${added.length}件）\n\n${head}${added.map(row).join("\n")}\n`);
+const added = review.filter((e) => e.viBasis.length >= 2), one = review.filter((e) => e.viBasis.length === 1);
+const CHECKS = readJson("data/criteria-checks.json"), done = one.filter((e) => CHECKS[e.id]?.listed === false), single = one.filter((e) => !CHECKS[e.id]);
+writeFileSync("docs/criteria-vi.md", `# 登録基準(vi)の補完\n\n\`npm run build:data\` が作る一覧。手で直さない。\n\nUNESCOの書き出しデータ（whc001）には(vi)が1件もないため、3つの出典のうち2つ以上に(vi)がある遺産に補った。データでは \`criteriaAdded\` に印と根拠を残し、アプリでは「補完」と表示する。\n\n## 確認が必要: 1つの出典にしかなく、加えなかった遺産（${single.length}件）\n\n${single.length ? head + single.map(row).join("\n") : "なし"}\n\n## 確認済み: UNESCOのページに(vi)がなく、加えないのが正しい遺産（${done.length}件）\n\n本人がUNESCOのページで確認した（${done.map((e) => CHECKS[e.id].date)[0]}）。記録は \`data/criteria-checks.json\`。\n\n${head}${done.map(row).join("\n")}\n\n## 補った遺産（${added.length}件）\n\n${head}${added.map(row).join("\n")}\n`);
 const n = {}; for (const r of review) for (const x of r.reasons) n[x] = (n[x] ?? 0) + 1;
 console.log({ sites: sites.length, flagged: review.filter((r) => r.reasons.length).length, reasons: n, contain: sites.filter((s) => s.photos[0]?.fit === "contain").length });

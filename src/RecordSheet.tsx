@@ -3,7 +3,7 @@ import { REGION, type Data } from "./data";
 import { exportRecords, mergeRecords, parseRecords, useRecords } from "./store";
 import { Sheet } from "./Sheet";
 
-export function RecordSheet({ data, onClose }: { data: Data; onClose: () => void }) {
+export function RecordSheet({ data, onClose, openAbout }: { data: Data; onClose: () => void; openAbout: () => void }) {
   const rec = useRecords(), input = useRef<HTMLInputElement>(null), [msg, setMsg] = useState("");
   const n = (m: "fav" | "been" | "want") => Object.keys(rec[m]).filter((id) => data.byId.has(Number(id))).length;
   async function save() {
@@ -33,6 +33,8 @@ export function RecordSheet({ data, onClose }: { data: Data; onClose: () => void
       <div className="chips"><button onClick={save}>書き出す</button><button onClick={() => input.current?.click()}>読み込む</button></div>
       <input ref={input} type="file" accept="application/json,.json" hidden onChange={(e) => load(e.target.files?.[0])} />
       <p role="status">{msg}</p>
+      <h3>このアプリについて</h3>
+      <div className="chips"><button onClick={openAbout}>出典とライセンス</button></div>
     </Sheet>
   );
 }

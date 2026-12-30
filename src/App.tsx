@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { loadData, type Data } from "./data";
+import { AboutSheet } from "./AboutSheet";
 import { DetailView } from "./DetailView";
 import { applyFilter, NO_FILTER, type Filter } from "./filter";
 import { FilterSheet } from "./FilterSheet";
@@ -7,6 +8,7 @@ import { Icon } from "./icons";
 import { RecordSheet } from "./RecordSheet";
 import { openTab, useRoute, type Tab } from "./route";
 import { saveFailed, useRecords } from "./store";
+import { applyUpdate, useUpdate } from "./update";
 import { Zukan } from "./Zukan";
 
 const MapView = lazy(() => import("./MapView"));
@@ -22,7 +24,7 @@ export function App() {
 
 function Main({ data }: { data: Data }) {
   const route = useRoute(), rec = useRecords();
-  const [filter, setFilter] = useState<Filter>(NO_FILTER), [sheet, setSheet] = useState<"filter" | "records">();
+  const [filter, setFilter] = useState<Filter>(NO_FILTER), [sheet, setSheet] = useState<"filter" | "records" | "about">(), update = useUpdate();
   const [mapUsed, setMapUsed] = useState(route.tab === "map");
   useEffect(() => { if (route.tab === "map") setMapUsed(true); }, [route.tab]);
   // 印で絞っていないときは、印を付けても一覧を作り直さない
@@ -43,7 +45,9 @@ function Main({ data }: { data: Data }) {
       </div>
       {saveFailed() && <p className="save-error" role="alert">記録を保存できません。端末の空き容量や、プライベートブラウズを確かめてください。</p>}
       {sheet === "filter" && <FilterSheet data={data} value={filter} set={setFilter} count={list.length} onClose={() => setSheet(undefined)} />}
-      {sheet === "records" && <RecordSheet data={data} onClose={() => setSheet(undefined)} />}
+      {sheet === "records" && <RecordSheet data={data} openAbout={() => setSheet("about")} onClose={() => setSheet(undefined)} />}
+      {sheet === "about" && <AboutSheet onClose={() => setSheet(undefined)} />}
+      {update && !site && !sheet && <div className="update" role="status"><span>新しい版があります</span><button className="main" onClick={applyUpdate}>更新する</button></div>}
       {site && <DetailView key={site.id} s={site} data={data} />}
     </div>
   );

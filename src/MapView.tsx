@@ -12,15 +12,15 @@ import { useRecords } from "./store";
 const points = (list: Site[]) => ({ type: "FeatureCollection" as const, features: list.filter((s) => s.lat != null).map((s) => ({
   type: "Feature" as const, properties: { id: s.id, k: s.k }, geometry: { type: "Point" as const, coordinates: [s.lng!, s.lat!] } })) });
 
-function addLayers(map: GLMap, list: Site[], dark: boolean) {
+function addLayers(map: GLMap, list: Site[]) {
   if (map.getSource("sites")) return;
   for (const k of Object.keys(CATEGORY) as Category[]) if (!map.hasImage(k)) map.addImage(k, pinImage(k), { pixelRatio: 2 });
   map.addSource("sites", { type: "geojson", data: points(list), cluster: true, clusterRadius: 42, clusterMaxZoom: 8 });
   map.addSource("selected", { type: "geojson", data: points([]) });
   map.addLayer({ id: "clusters", type: "circle", source: "sites", filter: ["has", "point_count"], paint: {
-    "circle-color": dark ? "#e8eef0" : "#22343b", "circle-radius": ["step", ["get", "point_count"], 17, 10, 21, 50, 26, 150, 31], "circle-stroke-color": dark ? "#0008" : "#fffc", "circle-stroke-width": 3 } });
+    "circle-color": "#22343b", "circle-radius": ["step", ["get", "point_count"], 17, 10, 21, 50, 26, 150, 31], "circle-stroke-color": "#fffc", "circle-stroke-width": 3 } });
   map.addLayer({ id: "cluster-count", type: "symbol", source: "sites", filter: ["has", "point_count"],
-    layout: { "text-field": ["to-string", ["get", "point_count"]], "text-font": ["Noto Sans Bold"], "text-size": 14, "text-allow-overlap": true }, paint: { "text-color": dark ? "#14232a" : "#fff" } });
+    layout: { "text-field": ["to-string", ["get", "point_count"]], "text-font": ["Noto Sans Bold"], "text-size": 14, "text-allow-overlap": true }, paint: { "text-color": "#fff" } });
   map.addLayer({ id: "halo", type: "circle", source: "selected", paint: { "circle-radius": 21, "circle-color": "#2f8cff", "circle-opacity": 0.35, "circle-stroke-color": "#2f8cff", "circle-stroke-width": 3 } });
   map.addLayer({ id: "pins", type: "symbol", source: "sites", filter: ["!", ["has", "point_count"]], layout: { "icon-image": ["get", "k"], "icon-allow-overlap": true, "icon-ignore-placement": true } });
 }
@@ -36,7 +36,7 @@ export default function MapView({ data, list, filter, setFilter, openFilter, act
   useEffect(() => {
     let gone = false, m: GLMap | undefined;
     const media = matchMedia("(prefers-color-scheme: dark)");
-    const restyle = () => { const d = isDark(); loadStyle(d).then((s) => { if (gone || !m) return; m.setStyle(s, { diff: false }); m.once("style.load", () => addLayers(m!, latest.current, d)); }).catch(() => {}); };
+    const restyle = () => { loadStyle(isDark()).then((s) => { if (gone || !m) return; m.setStyle(s, { diff: false }); m.once("style.load", () => addLayers(m!, latest.current)); }).catch(() => {}); };
     setState("loading");
     loadStyle(isDark()).then((style) => {
       if (gone) return;
@@ -45,7 +45,7 @@ export default function MapView({ data, list, filter, setFilter, openFilter, act
       if (import.meta.env.DEV) Object.assign(window, { __map: m });
       m.touchZoomRotate.disableRotation();
       m.addControl(new AttributionControl({ compact: false }), "bottom-right");
-      m.on("load", () => { addLayers(m!, latest.current, isDark()); setState("ready"); });
+      m.on("load", () => { addLayers(m!, latest.current); setState("ready"); });
       m.on("click", async (e: MapMouseEvent) => {
         const near = (r: number): [[number, number], [number, number]] => [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
         if (!m!.getLayer("pins")) return;
