@@ -8,10 +8,14 @@ import { markSeen, toggle, useRecords } from "./store";
 const MiniMap = lazy(() => import("./MiniMap"));
 const MARKS: [("fav" | "been" | "want"), IconName, string][] = [["fav", "fav", "お気に入り"], ["been", "been", "行った"], ["want", "want", "行きたい"]];
 
+const HOSTS: Record<string, string> = { "whc.unesco.org": "UNESCO World Heritage Centre", "online.bunka.go.jp": "文化庁 文化遺産オンライン", "www.mlit.go.jp": "国土交通省 多言語解説文データベース", "www.env.go.jp": "環境省",
+  "www.city.kyoto.lg.jp": "京都市", "www.kiyomizudera.or.jp": "清水寺", "www.miyajima.or.jp": "宮島観光協会", "www.pref.aomori.lg.jp": "青森県", "www.pref.shimane.lg.jp": "島根県", "www.chusonji.or.jp": "中尊寺", "www.pref.yamanashi.jp": "山梨県",
+  "www.cas.go.jp": "内閣官房", "www.city.nagasaki.lg.jp": "長崎市", "okinoshima-heritage.jp": "「神宿る島」宗像・沖ノ島と関連遺産群 公式パンフレット", "www.city.sakai.lg.jp": "堺市", "www.city.hiroshima.lg.jp": "広島市", "www.mext.go.jp": "文部科学省",
+  "www.pref.wakayama.lg.jp": "和歌山県", "100m2.shiretoko.or.jp": "しれとこ100平方メートル運動", "ryukyushimpo.jp": "琉球新報", "bunshun.jp": "文春オンライン", "www.kobe-np.co.jp": "神戸新聞", "www.pbs.org": "PBS NOVA" };
 const sourceName = (u: string) => { const w = /^https:\/\/(ja|en)\.wikipedia\.org\/wiki\/(.+)$/.exec(u);
-  return w ? `${w[1] === "ja" ? "日本語版" : "英語版"}Wikipedia「${decodeURIComponent(w[2]).replace(/_/g, " ")}」` : "UNESCO World Heritage Centre"; };
+  return w ? `${w[1] === "ja" ? "日本語版" : "英語版"}Wikipedia「${decodeURIComponent(w[2]).replace(/_/g, " ")}」` : HOSTS[new URL(u).hostname] ?? new URL(u).hostname; };
 
-export function DetailView({ s, data }: { s: Site; data: Data }) {
+export function DetailView({ s, data, onTag }: { s: Site; data: Data; onTag: (tag: string) => void }) {
   const rec = useRecords(), box = useRef<HTMLDivElement>(null), mapAt = useRef<HTMLDivElement>(null);
   const [d, setD] = useState<Detail>(), [error, setError] = useState(false), [open, setOpen] = useState<string>(), [near, setNear] = useState(false);
   const get = () => { setError(false); loadDetail(s.id).then(setD).catch(() => setError(true)); };
@@ -38,6 +42,8 @@ export function DetailView({ s, data }: { s: Site; data: Data }) {
           <h2>つながる遺産</h2><ul className="related">{d.content.related.map((r) => { const x = data.byId.get(r.id); return x && (
             <li key={r.id}><button onClick={() => openSite(r.id)}><span className="map-card-photo"><Photo src={x.t} alt="" focus={x.o} fallback={<span />} /></span><span><b>{x.ja}</b>{r.reason}</span></button></li>); })}</ul>
         </article>}
+
+        {!!s.tg?.length && <><h2>テーマでつながる</h2><div className="chips">{s.tg.map((t) => <button key={t} onClick={() => onTag(data.tags[t][1])}>{data.tags[t][1]}</button>)}</div></>}
 
         <h2>登録基準</h2>
         <p className="hint">押すと意味が出ます。</p>

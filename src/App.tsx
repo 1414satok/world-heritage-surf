@@ -48,7 +48,7 @@ function Main({ data }: { data: Data }) {
       {sheet === "records" && <RecordSheet data={data} openAbout={() => setSheet("about")} onClose={() => setSheet(undefined)} />}
       {sheet === "about" && <AboutSheet onClose={() => setSheet(undefined)} />}
       {update && !site && !sheet && <div className="update" role="status"><span>新しい版があります</span><button className="main" onClick={applyUpdate}>更新する</button></div>}
-      {site && <DetailView key={site.id} s={site} data={data} />}
+      {site && <DetailView key={site.id} s={site} data={data} onTag={(tag) => { setFilter({ ...NO_FILTER, tag }); openTab("zukan"); }} />}
     </div>
   );
 }

@@ -37,7 +37,7 @@ export function Zukan({ data, list, filter, setFilter, openFilter, openRecords }
           <div className="title"><h1>図鑑</h1><button className="plain" onClick={openRecords}>見た {seen.toLocaleString()} / {data.sites.length.toLocaleString()}</button></div>
           <label className="search"><Icon n="search" /><input type="search" enterKeyHint="search" placeholder="名前や国で探す" aria-label="名前や国で探す" value={q}
             onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }} /></label>
-          <p aria-live="polite">{shown.length.toLocaleString()}件</p>
+          <p aria-live="polite">{filter.tag && `「${filter.tag}」 `}{shown.length.toLocaleString()}件</p>
         </header>
         {shown.length === 0 && <div className="empty"><p>条件に合う遺産がありません。</p><button className="main" onClick={() => { setQ(""); setFilter(NO_FILTER); }}>検索と絞り込みを外す</button></div>}
         <ul className="grid">{shown.slice(0, limit).map((s) => <Card key={s.id} s={s} where={place(s, data)} fav={!!rec.fav[s.id]} been={!!rec.been[s.id]} want={!!rec.want[s.id]} />)}</ul>

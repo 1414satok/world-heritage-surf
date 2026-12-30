@@ -49,6 +49,9 @@ err("作者の記載がない写真（パブリックドメインとCC0を除く
 err("Commons以外の写真", sites.filter((s) => s.photos.some((p) => ![p.thumbUrl, p.largeUrl].every((u) => /^https:\/\/(upload|thumb)\.wikimedia\.org\/wikipedia\/commons\//.test(u)))));
 err("relatedの指す先がない", sites.filter((s) => s.content?.related.some((r) => !ids.has(r.id))));
 
+const tags = readJson("data/tags.json");
+err("タグの指す先がない、または1件だけ", tags.filter((t) => t.sites.length < 2 || t.sites.some((i) => !ids.has(i))), (t) => t.name);
+if (new Set(tags.map((t) => t.name)).size !== tags.length) errors.push("タグ名の重複");
 const count = (f) => Object.entries(sites.reduce((n, s) => { for (const k of [f(s)].flat()) n[k] = (n[k] ?? 0) + 1; return n; }, {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join("、");
 console.log(`総数 ${sites.length}件、国 ${new Set(sites.flatMap((s) => s.countries)).size}、危機遺産 ${sites.filter((s) => s.inDanger).length}件
 種別: ${count((s) => s.category)}

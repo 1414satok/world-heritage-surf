@@ -49,6 +49,7 @@
 - `review/` 写真の確認ページ。開発中だけ使う
 - `data/sites.json` 全件のデータ（生成物。手で直さず、`data/overrides.json` を直す）
 - `data/content/<ID>.json` 解説。別の確認役が出典と照合したら `checked: true`
+- `data/tags.json` つながりのタグ。`data/candidates.json` 先に解説を書く300件
 - `data/photo-notes.json` 写真を目で見た結果
 - `data/raw/` 取得した元データ。Git管理外
 - `data/LICENSE.md` 公開データのライセンス。コードはMIT（`LICENSE`）、写真は1枚ごと

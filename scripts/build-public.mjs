@@ -10,10 +10,12 @@ const countries = Object.fromEntries(codes.map((c) => [c, [NAMES[c] ?? ja.of(c),
 const YOMI = readJson("data/yomi.json"); // 日本の遺産の読みと通称（検索用）
 const NOTE = { 148: "エルサレム（ヨルダンによる申請）" };
 rmSync("public/data", { recursive: true, force: true });
-writeJson("public/data/index.json", { countries, sites: sites.map((s) => { const p = s.photos[0]; return {
+const tags = readJson("data/tags.json");
+const tagOf = (id) => tags.flatMap((t, i) => (t.sites.includes(id) ? [i] : []));
+writeJson("public/data/index.json", { countries, tags: tags.map((t) => [t.axis, t.name]), sites: sites.map((s) => { const p = s.photos[0]; return {
   id: s.id, ja: s.nameJa, ...(YOMI[s.id] ? { yo: YOMI[s.id] } : {}), en: s.nameEn, c: s.countries, ...(s.countries.length ? {} : { cn: NOTE[s.id] ?? s.countryNote }),
   r: s.region, k: s.category, cr: s.criteria, y: s.yearInscribed, ...(s.inDanger ? { d: 1 } : {}), lat: s.lat, lng: s.lng,
-  ...(p ? { t: p.thumbUrl, f: p.fit, ...(p.focus ? { o: p.focus } : {}) } : {}) }; }) });
+  ...(tagOf(s.id).length ? { tg: tagOf(s.id) } : {}), ...(p ? { t: p.thumbUrl, f: p.fit, ...(p.focus ? { o: p.focus } : {}) } : {}) }; }) });
 // 解説は data/content/<ID>.json に1件ずつ置く
 const content = (id) => (existsSync(`data/content/${id}.json`) ? readJson(`data/content/${id}.json`) : undefined);
 const parts = Array.from({ length: 16 }, () => ({}));

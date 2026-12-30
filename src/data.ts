@@ -3,7 +3,7 @@ import type { Fit } from "./photoFit";
 export type Category = "cultural" | "natural" | "mixed";
 export type Site = {
   id: number; ja: string; yo?: string; en: string; c: string[]; cn?: string; r: string; k: Category; cr: string[]; y: number; d?: 1;
-  lat: number | null; lng: number | null; t?: string; f?: Fit; o?: string; key: string;
+  lat: number | null; lng: number | null; tg?: number[]; t?: string; f?: Fit; o?: string; key: string;
 };
 export type Photo = { thumbUrl: string; largeUrl: string; pageUrl: string; author: string; license: string; licenseUrl?: string; fit: Fit; focus?: string };
 export type Detail = {
@@ -11,7 +11,7 @@ export type Detail = {
   photos: Photo[]; links: { unesco: string; wikipediaJa?: string };
   content?: { hook: string; summary: string; whyListed: string; keyFacts: string[]; related: { id: number; reason: string }[]; sources: string[]; checked: boolean };
 };
-export type Data = { sites: Site[]; byId: Map<number, Site>; countries: Record<string, [string, string]> };
+export type Data = { sites: Site[]; byId: Map<number, Site>; countries: Record<string, [string, string]>; tags: [string, string][] };
 
 const BASE = import.meta.env.BASE_URL + "data/";
 const get = async (f: string) => { const r = await fetch(BASE + f); if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); };
@@ -25,9 +25,9 @@ export function normalize(s: string) {
     .replace(/[\s・･＝=\-‐–—ー、,.’'"「」()（）:：/／]/g, "");
 }
 export async function loadData(): Promise<Data> {
-  const { countries, sites } = await get("index.json") as { countries: Data["countries"]; sites: Site[] };
-  for (const s of sites) s.key = normalize([s.ja, s.yo ?? "", s.en, s.cn ?? "", ...s.c.flatMap((c) => countries[c])].join("|"));
-  return { sites, countries, byId: new Map(sites.map((s) => [s.id, s])) };
+  const { countries, sites, tags } = await get("index.json") as { countries: Data["countries"]; sites: Site[]; tags: Data["tags"] };
+  for (const s of sites) s.key = normalize([s.ja, s.yo ?? "", s.en, s.cn ?? "", ...s.c.flatMap((c) => countries[c]), ...(s.tg ?? []).map((t) => tags[t][1])].join("|"));
+  return { sites, countries, tags, byId: new Map(sites.map((s) => [s.id, s])) };
 }
 const parts = new Map<number, Promise<Record<string, Detail>>>();
 export function loadDetail(id: number): Promise<Detail> {

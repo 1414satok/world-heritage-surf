@@ -27,6 +27,8 @@ export function FilterSheet({ data, value, set, count, onClose }: { data: Data; 
         <label className="field">地域<select value={value.region} onChange={(e) => up({ region: e.target.value })}><option value="">すべて</option>{Object.entries(REGION).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></label>
         <label className="field">国<select value={value.country} onChange={(e) => up({ country: e.target.value })}><option value="">すべて</option>{countries.map((c) => <option key={c.c} value={c.c}>{c.name}（{c.n}）</option>)}</select></label>
       </fieldset>
+      <fieldset><legend>つながり</legend><label className="field">テーマ<select value={value.tag} onChange={(e) => up({ tag: e.target.value })}><option value="">すべて</option>
+        {[...new Set(data.tags.map((t) => t[0]))].map((a) => <optgroup key={a} label={a}>{data.tags.filter((t) => t[0] === a).map((t) => <option key={t[1]}>{t[1]}</option>)}</optgroup>)}</select></label></fieldset>
       <fieldset><legend>登録年</legend><div className="years">
         <select aria-label="登録年の始まり" value={value.from} onChange={(e) => up({ from: e.target.value })}><option value="">最初</option>{years.map((y) => <option key={y}>{y}</option>)}</select><span>から</span>
         <select aria-label="登録年の終わり" value={value.to} onChange={(e) => up({ to: e.target.value })}><option value="">最新</option>{years.map((y) => <option key={y}>{y}</option>)}</select></div></fieldset>
