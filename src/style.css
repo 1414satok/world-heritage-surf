@@ -85,6 +85,10 @@ ul { list-style: none; padding: 0; }
 .marks [aria-pressed=true] { font-weight: 700; } .marks [aria-pressed=true] svg { color: light-dark(#d02f3e, #ff7480); }
 .detail h2 { font-size: 20px; margin: 34px 0 10px; }
 .read { font-family: var(--mincho); font-size: 18px; line-height: 2; }
+.read p + p { margin-top: 1em; } .detail article { margin-top: 16px; }
+.facts { display: grid; gap: 10px; } .facts li { padding-left: 1.2em; position: relative; } .facts li::before { content: ""; position: absolute; left: 2px; top: .7em; width: 6px; height: 6px; border-radius: 50%; background: var(--sub); }
+.related { display: grid; gap: 14px; } .related button { display: grid; grid-template-columns: 92px 1fr; gap: 14px; align-items: center; text-align: left; width: 100%; } .related b { display: block; line-height: 1.45; } .related span:last-child { line-height: 1.6; }
+.sources a { display: inline-flex; align-items: center; min-height: 44px; }
 .hint { color: var(--sub); font-size: 14px; } .hint strong { color: var(--ink); }
 .crit-text { margin-top: 12px; } .crit-text .hint { margin-top: 6px; }
 .detail dl { display: grid; grid-template-columns: 5em 1fr; gap: 10px 12px; } dt { color: var(--sub); } dd { overflow-wrap: anywhere; }

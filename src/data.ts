@@ -9,7 +9,7 @@ export type Photo = { thumbUrl: string; largeUrl: string; pageUrl: string; autho
 export type Detail = {
   extensions: number[]; criteriaAdded?: { criterion: string; basis: string[] }; locationNote?: { name: string; basis: string; sources: string[] };
   photos: Photo[]; links: { unesco: string; wikipediaJa?: string };
-  content?: { hook: string; summary: string; whyListed: string };
+  content?: { hook: string; summary: string; whyListed: string; keyFacts: string[]; related: { id: number; reason: string }[]; sources: string[]; checked: boolean };
 };
 export type Data = { sites: Site[]; byId: Map<number, Site>; countries: Record<string, [string, string]> };
 

@@ -36,6 +36,8 @@
 - `npm run build:public` 配信用の `public/data/` を作る（`dev` と `build` の前に自動で動く）
 - `node scripts/search-commons.mjs "検索語"` または `"Category:名前"` 代わりの写真を探す
 - `npm run check:data` データ検証
+- `npm run check:content` 解説の字数と形式の検査
+- `node scripts/fetch-sources.mjs <ID> ...` 解説の資料を `data/raw/sources/` に集める
 - 写真の確認ページ: `npm run dev` のあと末尾に `review/`。保存先は `data/overrides.json`
 
 ## フォルダ構成
@@ -46,6 +48,7 @@
 - `scripts/` データの取得と変換
 - `review/` 写真の確認ページ。開発中だけ使う
 - `data/sites.json` 全件のデータ（生成物。手で直さず、`data/overrides.json` を直す）
+- `data/content/<ID>.json` 解説。別の確認役が出典と照合したら `checked: true`
 - `data/photo-notes.json` 写真を目で見た結果
 - `data/raw/` 取得した元データ。Git管理外
 - `data/LICENSE.md` 公開データのライセンス。コードはMIT（`LICENSE`）、写真は1枚ごと

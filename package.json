@@ -12,7 +12,8 @@
     "check:data": "node scripts/check-data.mjs",
     "build:public": "node scripts/build-public.mjs",
     "predev": "npm run -s build:public",
-    "prebuild": "npm run -s build:public"
+    "prebuild": "npm run -s build:public",
+    "check:content": "node scripts/check-content.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.23.1",

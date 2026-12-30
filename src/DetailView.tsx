@@ -2,11 +2,14 @@ import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { BASIS, CATEGORY, CRITERIA, loadDetail, place, REGION, type Data, type Detail, type Site } from "./data";
 import { Icon, Shape, type IconName } from "./icons";
 import { Photo } from "./Photo";
-import { closeSite, restoreFocus } from "./route";
+import { closeSite, openSite, restoreFocus } from "./route";
 import { markSeen, toggle, useRecords } from "./store";
 
 const MiniMap = lazy(() => import("./MiniMap"));
 const MARKS: [("fav" | "been" | "want"), IconName, string][] = [["fav", "fav", "お気に入り"], ["been", "been", "行った"], ["want", "want", "行きたい"]];
+
+const sourceName = (u: string) => { const w = /^https:\/\/(ja|en)\.wikipedia\.org\/wiki\/(.+)$/.exec(u);
+  return w ? `${w[1] === "ja" ? "日本語版" : "英語版"}Wikipedia「${decodeURIComponent(w[2]).replace(/_/g, " ")}」` : "UNESCO World Heritage Centre"; };
 
 export function DetailView({ s, data }: { s: Site; data: Data }) {
   const rec = useRecords(), box = useRef<HTMLDivElement>(null), mapAt = useRef<HTMLDivElement>(null);
@@ -27,7 +30,14 @@ export function DetailView({ s, data }: { s: Site; data: Data }) {
       <div className="detail-body">
         <div className="marks">{MARKS.map(([m, i, l]) => <button key={m} aria-pressed={!!rec[m][s.id]} onClick={() => toggle(m, s.id)}><Icon n={i} fill={!!rec[m][s.id]} />{l}</button>)}</div>
         {error && <div className="notice"><p>詳しい情報を読み込めませんでした。</p><button className="main" onClick={get}>もう一度読み込む</button></div>}
-        {d?.content && <><p className="read">{d.content.summary}</p><h2>なぜ世界遺産なのか</h2><p className="read">{d.content.whyListed}</p></>}
+        {d?.content && <article>
+          {!d.content.checked && <p className="hint">この解説は、出典との照合がまだ済んでいません。</p>}
+          <div className="read">{d.content.summary.split(/\n\n+/).map((t) => <p key={t}>{t}</p>)}</div>
+          <h2>なぜ世界遺産なのか</h2><p className="read">{d.content.whyListed}</p>
+          <h2>覚えておきたいこと</h2><ul className="facts">{d.content.keyFacts.map((t) => <li key={t}>{t}</li>)}</ul>
+          <h2>つながる遺産</h2><ul className="related">{d.content.related.map((r) => { const x = data.byId.get(r.id); return x && (
+            <li key={r.id}><button onClick={() => openSite(r.id)}><span className="map-card-photo"><Photo src={x.t} alt="" focus={x.o} fallback={<span />} /></span><span><b>{x.ja}</b>{r.reason}</span></button></li>); })}</ul>
+        </article>}
 
         <h2>登録基準</h2>
         <p className="hint">押すと意味が出ます。</p>
@@ -51,6 +61,7 @@ export function DetailView({ s, data }: { s: Site; data: Data }) {
         {d && <><h2>もっと調べる</h2>
           <ul className="links"><li><a href={d.links.unesco} target="_blank" rel="noreferrer">UNESCOのページ（英語）</a></li>
             {d.links.wikipediaJa && <li><a href={d.links.wikipediaJa} target="_blank" rel="noreferrer">日本語版Wikipedia</a></li>}</ul></>}
+        {d?.content && <><h2>解説の出典</h2><ul className="sources">{d.content.sources.map((u) => <li key={u}><a href={u} target="_blank" rel="noreferrer">{sourceName(u)}</a></li>)}</ul></>}
         {p && <p className="credit">写真: {p.author} / {p.licenseUrl ? <a href={p.licenseUrl} target="_blank" rel="noreferrer">{p.license}</a> : p.license} / <a href={p.pageUrl} target="_blank" rel="noreferrer">Wikimedia Commons</a></p>}
         <p className="credit">遺産のデータ: UNESCO（<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>）を加工。</p>
       </div>
