@@ -19,7 +19,10 @@ err("必須項目の欠け", sites.filter((s) => !s.nameEn || !s.nameJa || !s.re
 const NAT = new Set(["vii", "viii", "ix", "x"]);
 err("種別と登録基準が合わない", sites.filter((s) => s.criteria.length && (s.category === "mixed") !== (s.criteria.some((c) => NAT.has(c)) && s.criteria.some((c) => !NAT.has(c)))
   || (s.category === "cultural" && s.criteria.some((c) => NAT.has(c))) || (s.category === "natural" && s.criteria.some((c) => !NAT.has(c)))), (s) => `${s.id} ${s.nameJa} ${s.category} ${s.criteria}`);
-note("登録基準がない遺産", sites.filter((s) => !s.criteria.length));
+err("登録基準がない遺産", sites.filter((s) => !s.criteria.length));
+notes.push(`登録基準(vi)を補った遺産: ${sites.filter((s) => s.criteriaAdded).length}件（一覧は docs/criteria-vi.md）`);
+err("(vi)の根拠が2つ未満", sites.filter((s) => s.criteria.includes("vi") && !(s.criteriaAdded?.basis.length >= 2)));
+note("代表地点を使っている遺産", sites.filter((s) => s.locationNote), (s) => `${s.id} ${s.nameJa}: ${s.locationNote.name}`);
 note("国コードがない遺産", sites.filter((s) => !s.countries.length), (s) => `${s.id} ${s.nameJa}（UNESCOの記載: ${s.countryNote}）`);
 note("座標がない遺産", sites.filter((s) => s.lat == null));
 err("座標が範囲外", sites.filter((s) => s.lat != null && (Math.abs(s.lat) > 90 || Math.abs(s.lng) > 180 || (!s.lat && !s.lng))));
@@ -41,7 +44,8 @@ note("国の形がなく座標を照合できない遺産", far.filter((s) => s.
 note("日本語名がない遺産", sites.filter((s) => !s.nameJaSource), (s) => `${s.id} ${s.nameEn}`);
 note("写真がない遺産", sites.filter((s) => !s.photos.length));
 err("ライセンス情報がない写真", sites.filter((s) => s.photos.some((p) => !p.license || !p.pageUrl)));
-note("作者の記載がない写真", sites.filter((s) => s.photos.some((p) => p.author === "作者の記載なし")));
+const FREE_OF_CREDIT = /^(public domain|pd|cc0)/i, noAuthor = (s) => s.photos.some((p) => p.author === "作者の記載なし" && !FREE_OF_CREDIT.test(p.license));
+err("作者の記載がない写真（パブリックドメインとCC0を除く）", sites.filter(noAuthor));
 err("Commons以外の写真", sites.filter((s) => s.photos.some((p) => ![p.thumbUrl, p.largeUrl].every((u) => /^https:\/\/(upload|thumb)\.wikimedia\.org\/wikipedia\/commons\//.test(u)))));
 err("relatedの指す先がない", sites.filter((s) => s.content?.related.some((r) => !ids.has(r.id))));
 

@@ -1,5 +1,5 @@
 // 取得済みの元データと data/overrides.json から、data/sites.json と確認用の data/build/review.json を作る。
-import { existsSync } from "node:fs";
+import { existsSync, writeFileSync } from "node:fs";
 import { readJson, writeJson } from "./lib.mjs";
 import { unesco, items, jawiki } from "./join.mjs";
 import { autoFit } from "../src/photoFit.ts";
@@ -8,6 +8,7 @@ import { candidates, imageInfo } from "./fetch-photos.mjs";
 const overrides = existsSync("data/overrides.json") ? readJson("data/overrides.json") : {};
 // 選んだ写真を目で見た結果（差し替え、気になる点、見た写真）
 const notes = existsSync("data/photo-notes.json") ? readJson("data/photo-notes.json") : { picks: {}, concerns: {}, looked: {} };
+const LOCATIONS = readJson("data/locations.json"); // 座標がない遺産の代表地点
 const ORDER = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"];
 const text = (h = "") => h.replace(/<(style|script)[\s\S]*?<\/\1>/g, "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"')
   .replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ").trim();
@@ -15,10 +16,11 @@ const text = (h = "") => h.replace(/<(style|script)[\s\S]*?<\/\1>/g, "").replace
 function criteria(s) {
   const c = s.criteria_txt?.match(/[ivx]+/g) ?? [];
   // 書き出しデータの列には (vi) が1件もない。UNESCOの本文、Wikidata、日本語版一覧の2つ以上が一致したときだけ加える
-  const votes = [/[Cc]riteri(on|a)[^.:]{0,40}\(?\bvi\b\)?/.test(s.justification_en ?? ""),
-    items.get(s.id).some((i) => i.criteria.has("vi")), !!jawiki.get(s.id)?.criteria.has("vi")].filter(Boolean).length;
-  if (votes >= 2) c.push("vi");
-  return { list: ORDER.filter((x) => c.includes(x)), viVotes: votes };
+  const basis = [/[Cc]riteri(on|a)[^.:]{0,40}\(?\bvi\b\)?/.test(s.justification_en ?? "") && "unesco-text",
+    items.get(s.id).some((i) => i.criteria.has("vi")) && "wikidata", jawiki.get(s.id)?.criteria.has("vi") && "jawiki"].filter(Boolean);
+  const add = basis.length >= 2 && !c.includes("vi");
+  if (add) c.push("vi");
+  return { list: ORDER.filter((x) => c.includes(x)), basis, add };
 }
 /** 構成資産が散らばると平均の座標が海上などになるため、平均に最も近い実在の地点を使う。 */
 function location(s) {
@@ -61,7 +63,7 @@ const info = await imageInfo([...cand.values()].flatMap((m) => [...m.keys()]));
 const extraInfo = await imageInfo(extra.filter((f) => !info.has(f)));
 const sites = [], review = [];
 for (const s of unesco) {
-  const o = overrides[s.id] ?? {}, it = items.get(s.id)[0], jw = jawiki.get(s.id), c = criteria(s), loc = location(s);
+  const o = overrides[s.id] ?? {}, it = items.get(s.id)[0], jw = jawiki.get(s.id), c = criteria(s), rep = LOCATIONS[s.id], loc = location(s) ?? rep;
   const seen = new Map();
   for (const [f, sources] of cand.get(s.id)) {
     const x = inspect(f, info.get(f)), dup = seen.get(x.file);
@@ -86,14 +88,19 @@ for (const s of unesco) {
   sites.push({ id: s.id, nameEn: s.name_en, nameJa: nameJa ?? s.name_en,
     nameJaSource: o.nameJa ? (o.nameJaSource ?? "textbook") : jw?.names[0] ? "wikipedia" : it.ja ? "wikidata" : null,
     countries: s.iso_codes ?? [], ...(s.iso_codes ? {} : { countryNote: s.states_names.join(", ") }),
-    region: s.region, category: s.category.toLowerCase(), criteria: c.list, yearInscribed: year,
+    region: s.region, category: s.category.toLowerCase(), criteria: c.list, ...(c.add ? { criteriaAdded: { criterion: "vi", basis: c.basis } } : {}), yearInscribed: year,
     extensions: [...new Set(years.filter((y) => y !== year))].sort(), inDanger: String(s.danger) === "true",
-    lat: loc?.lat ?? null, lng: loc?.lng ?? null, photos: photo ? [photo] : [],
+    lat: loc?.lat ?? null, lng: loc?.lng ?? null, ...(rep && loc === rep ? { locationNote: { name: rep.name, basis: rep.basis, sources: rep.sources } } : {}), photos: photo ? [photo] : [],
     links: { unesco: `https://whc.unesco.org/en/list/${s.id}`, ...(it.jaArticle ? { wikipediaJa: `https://ja.wikipedia.org/wiki/${encodeURIComponent(it.jaArticle)}` } : {}) },
     eras: [], themes: [] });
-  review.push({ id: s.id, viVotes: c.viVotes, reasons, concern, cleared: close && !reasons.length, picked: pick?.file ?? null, candidates: list.slice(0, 8) });
+  review.push({ id: s.id, viBasis: c.basis, reasons, concern, cleared: close && !reasons.length, picked: pick?.file ?? null, candidates: list.slice(0, 8) });
 }
 sites.sort((a, b) => a.id - b.id); review.sort((a, b) => a.id - b.id);
 writeJson("data/sites.json", sites, 1); writeJson("data/build/review.json", review);
+const NAME = { "unesco-text": "UNESCOの本文", wikidata: "Wikidata", jawiki: "日本語版Wikipediaの一覧" };
+const row = (e) => { const s = sites.find((x) => x.id === e.id); return `| ${e.id} | [${s.nameJa}](${s.links.unesco}) | ${s.criteria.join("、")} | ${e.viBasis.map((b) => NAME[b]).join("、")} |`; };
+const head = "| ID | 遺産（UNESCOのページ） | 登録基準 | (vi)がある出典 |\n|---|---|---|---|\n";
+const added = review.filter((e) => e.viBasis.length >= 2), single = review.filter((e) => e.viBasis.length === 1);
+writeFileSync("docs/criteria-vi.md", `# 登録基準(vi)の補完\n\n\`npm run build:data\` が作る一覧。手で直さない。\n\nUNESCOの書き出しデータ（whc001）には(vi)が1件もないため、3つの出典のうち2つ以上に(vi)がある遺産に補った。データでは \`criteriaAdded\` に印と根拠を残し、アプリでは「補完」と表示する。\n\n## 確認が必要: 1つの出典にしかなく、加えなかった遺産（${single.length}件）\n\n${head}${single.map(row).join("\n")}\n\n## 補った遺産（${added.length}件）\n\n${head}${added.map(row).join("\n")}\n`);
 const n = {}; for (const r of review) for (const x of r.reasons) n[x] = (n[x] ?? 0) + 1;
 console.log({ sites: sites.length, flagged: review.filter((r) => r.reasons.length).length, reasons: n, contain: sites.filter((s) => s.photos[0]?.fit === "contain").length });

@@ -1,0 +1,14 @@
+{
+  "868": {
+    "name": "サン＝セルナン大聖堂（トゥールーズ）",
+    "lat": 43.60849, "lng": 1.44213,
+    "basis": "UNESCOの本文が巡礼路を示す大きな聖堂の例として名前を挙げる構成資産（868-045）。位置はWikidataによる",
+    "sources": ["https://whc.unesco.org/en/list/868", "https://www.wikidata.org/wiki/Q1010268"]
+  },
+  "1567": {
+    "name": "ティプヴァル記念碑（フランス、ソンム県）",
+    "lat": 50.05056, "lng": 2.68583,
+    "basis": "英語版・フランス語版Wikipediaの構成資産一覧にある、英連邦の行方不明者の記念碑。139か所のうち代表として1か所を選んだ。位置は英語版Wikipediaの記事による",
+    "sources": ["https://en.wikipedia.org/wiki/Funerary_and_memory_sites_of_the_First_World_War_(Western_Front)", "https://en.wikipedia.org/wiki/Thiepval_Memorial"]
+  }
+}

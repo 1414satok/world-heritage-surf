@@ -97,6 +97,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1978,
   "extensions": [],
   "inDanger": false,
@@ -135,6 +143,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1978,
   "extensions": [],
   "inDanger": false,
@@ -219,14 +235,14 @@
   "lng": 38.06667,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Semien_Mountains_02.jpg/500px-Semien_Mountains_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Semien_Mountains_02.jpg/1920px-Semien_Mountains_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Semien_Mountains_02.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "w": 2848,
-    "h": 2136,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Simiensk%C3%A9_hory.jpg/500px-Simiensk%C3%A9_hory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Simiensk%C3%A9_hory.jpg/1920px-Simiensk%C3%A9_hory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Simiensk%C3%A9_hory.jpg",
+    "author": "Ondřej Žváček",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "w": 3456,
+    "h": 2592,
     "fit": "cover"
    }
   ],
@@ -528,6 +544,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": true,
@@ -607,6 +631,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": true,
@@ -760,6 +792,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1978,
   "extensions": [],
   "inDanger": false,
@@ -915,6 +955,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": false,
@@ -953,6 +1001,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -1074,6 +1130,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -1191,6 +1255,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -1229,6 +1301,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -1867,6 +1947,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -1906,6 +1994,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": false,
@@ -1945,6 +2041,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2024,6 +2128,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2063,6 +2175,14 @@
    "i",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2141,6 +2261,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2180,6 +2308,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2219,6 +2355,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2259,6 +2403,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2340,6 +2492,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [
    1990
@@ -2419,6 +2579,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2821,6 +2989,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -2861,6 +3037,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -3018,6 +3202,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1979,
   "extensions": [],
   "inDanger": false,
@@ -3135,6 +3327,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": false,
@@ -3211,6 +3411,14 @@
    "i",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": false,
@@ -3486,6 +3694,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1980,
   "extensions": [],
   "inDanger": false,
@@ -3680,6 +3896,14 @@
    "ix",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1981,
   "extensions": [
    1987,
@@ -3721,6 +3945,13 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1981,
   "extensions": [],
   "inDanger": true,
@@ -4074,6 +4305,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1981,
   "extensions": [],
   "inDanger": false,
@@ -4152,6 +4391,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1981,
   "extensions": [],
   "inDanger": false,
@@ -4230,6 +4477,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1981,
   "extensions": [],
   "inDanger": false,
@@ -4576,6 +4831,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -4617,6 +4880,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [],
   "inDanger": false,
@@ -4657,6 +4928,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2013,
   "extensions": [],
   "inDanger": false,
@@ -4736,6 +5015,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [],
   "inDanger": false,
@@ -4780,6 +5067,14 @@
    "ix",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [
    1989
@@ -5095,6 +5390,13 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [],
   "inDanger": true,
@@ -5449,6 +5751,13 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [],
   "inDanger": false,
@@ -5489,6 +5798,13 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1982,
   "extensions": [],
   "inDanger": false,
@@ -5691,6 +6007,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -5732,6 +6056,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2003,
   "extensions": [],
   "inDanger": true,
@@ -5807,6 +6139,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -6119,6 +6459,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2007,
   "extensions": [],
   "inDanger": false,
@@ -6235,6 +6583,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -6392,6 +6748,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -6432,6 +6796,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -6511,6 +6883,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -6591,6 +6971,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -6915,15 +7303,15 @@
   "lng": -78.33333,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ecuador_SanguayNationalPark.JPG/500px-Ecuador_SanguayNationalPark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Ecuador_SanguayNationalPark.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ecuador_SanguayNationalPark.JPG",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1280,
-    "h": 960,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sangay2.jpg/500px-Sangay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Sangay2.jpg/1920px-Sangay2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sangay2.jpg",
+    "author": "Albert Backer",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "w": 2592,
+    "h": 1944,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -7029,6 +7417,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -7107,6 +7503,14 @@
    "i",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -7145,6 +7549,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1983,
   "extensions": [],
   "inDanger": false,
@@ -7535,6 +7947,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1985,
   "extensions": [],
   "inDanger": true,
@@ -7573,6 +7993,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2019,
   "extensions": [],
   "inDanger": false,
@@ -7690,6 +8118,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -7731,6 +8167,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -8005,6 +8449,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -8044,6 +8496,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": true,
@@ -8082,6 +8542,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1985,
   "extensions": [],
   "inDanger": false,
@@ -8238,6 +8706,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2003,
   "extensions": [],
   "inDanger": false,
@@ -8277,6 +8753,14 @@
    "i",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -8355,6 +8839,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1985,
   "extensions": [],
   "inDanger": false,
@@ -8600,6 +9092,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -8640,6 +9140,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1984,
   "extensions": [],
   "inDanger": false,
@@ -8758,6 +9266,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1985,
   "extensions": [],
   "inDanger": false,
@@ -8884,14 +9400,14 @@
   "lng": 36.58731,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Qasr_Amra.jpg/500px-Qasr_Amra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Qasr_Amra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Qasr_Amra.jpg",
-    "author": "作者の記載なし",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/500px-Qusayr_Amra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/1920px-Qusayr_Amra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Qusayr_Amra.jpg",
+    "author": "Daniel Case",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 640,
-    "h": 385,
+    "w": 3408,
+    "h": 2097,
     "fit": "contain"
    }
   ],
@@ -9348,6 +9864,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1985,
   "extensions": [],
   "inDanger": false,
@@ -9546,15 +10070,15 @@
   "lng": -113.91664,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Usacanadaborder.jpg/500px-Usacanadaborder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Usacanadaborder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Usacanadaborder.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1279,
-    "h": 850,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Still_water_39.jpg/500px-Still_water_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Still_water_39.jpg/1920px-Still_water_39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Still_water_39.jpg",
+    "author": "Chris Light",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 3489,
+    "h": 2345,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -9744,15 +10268,15 @@
   "lng": 26.76653,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sveshtari_Thracian_tomb_Bulgaria_IFB.JPG/500px-Sveshtari_Thracian_tomb_Bulgaria_IFB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sveshtari_Thracian_tomb_Bulgaria_IFB.JPG/1920px-Sveshtari_Thracian_tomb_Bulgaria_IFB.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sveshtari_Thracian_tomb_Bulgaria_IFB.JPG",
-    "author": "作者の記載なし",
-    "license": "CC BY 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-    "w": 2560,
-    "h": 1920,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Thomb-Sveshtari-2.jpg/500px-Thomb-Sveshtari-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Thomb-Sveshtari-2.jpg/1920px-Thomb-Sveshtari-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomb-Sveshtari-2.jpg",
+    "author": "Interact-Bulgaria",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 6264,
+    "h": 2986,
+    "fit": "contain"
    }
   ],
   "links": {
@@ -9852,6 +10376,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -9971,6 +10503,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -10092,6 +10632,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -10133,6 +10681,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -10490,6 +11046,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -10567,6 +11131,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": true,
@@ -10652,6 +11224,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1986,
   "extensions": [],
   "inDanger": false,
@@ -10772,6 +11352,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -10814,6 +11402,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -10855,6 +11451,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -11093,6 +11697,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -11371,6 +11983,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -11497,15 +12117,15 @@
   "lng": 1.42997,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/ForbysIbizaTown_02.jpg/500px-ForbysIbizaTown_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/ForbysIbizaTown_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:ForbysIbizaTown_02.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1280,
-    "h": 960,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ibiza_%2821476323424%29.jpg/500px-Ibiza_%2821476323424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ibiza_%2821476323424%29.jpg/1920px-Ibiza_%2821476323424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ibiza_(21476323424).jpg",
+    "author": "Hans Põldoja from Estonia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "w": 2592,
+    "h": 1944,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -11568,6 +12188,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": true,
@@ -11608,6 +12236,13 @@
    "vii",
    "viii"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1990,
   "extensions": [
    1993
@@ -11650,6 +12285,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -11806,6 +12449,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -11969,6 +12620,14 @@
    "vi",
    "vii"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12011,6 +12670,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12096,6 +12763,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12137,6 +12812,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12177,6 +12860,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12295,6 +12986,14 @@
    "vii",
    "viii"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [
    1994
@@ -12376,6 +13075,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1987,
   "extensions": [],
   "inDanger": false,
@@ -12416,6 +13123,13 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -12535,6 +13249,14 @@
    "vi",
    "vii"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -12542,15 +13264,15 @@
   "lng": 24.21667,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Athos_13.jpg/500px-Athos_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/d/de/Athos_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Athos_13.jpg",
-    "author": "作者の記載なし",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Der_Berg_Athos.jpg/500px-Der_Berg_Athos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Der_Berg_Athos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Der_Berg_Athos.jpg",
+    "author": "Hombre",
     "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1200,
-    "h": 900,
-    "fit": "contain"
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "w": 1416,
+    "h": 1064,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -12770,6 +13492,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2006,
   "extensions": [],
   "inDanger": false,
@@ -12849,6 +13579,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -12890,6 +13628,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -13168,6 +13914,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -13367,6 +14121,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -13447,6 +14209,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1988,
   "extensions": [],
   "inDanger": false,
@@ -13842,6 +14612,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1989,
   "extensions": [],
   "inDanger": false,
@@ -13962,6 +14740,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1989,
   "extensions": [],
   "inDanger": false,
@@ -14002,6 +14788,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1990,
   "extensions": [],
   "inDanger": false,
@@ -14121,6 +14915,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1990,
   "extensions": [],
   "inDanger": false,
@@ -14319,6 +15121,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1990,
   "extensions": [],
   "inDanger": false,
@@ -14477,6 +15287,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1990,
   "extensions": [],
   "inDanger": false,
@@ -15025,6 +15843,14 @@
    "i",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1991,
   "extensions": [],
   "inDanger": false,
@@ -15685,6 +16511,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1991,
   "extensions": [],
   "inDanger": false,
@@ -15880,6 +16714,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1991,
   "extensions": [],
   "inDanger": false,
@@ -15919,6 +16761,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -16113,6 +16963,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1991,
   "extensions": [],
   "inDanger": false,
@@ -16192,6 +17050,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1991,
   "extensions": [],
   "inDanger": false,
@@ -16231,6 +17097,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1993,
   "extensions": [],
   "inDanger": false,
@@ -16309,6 +17183,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1992,
   "extensions": [],
   "inDanger": false,
@@ -16465,6 +17347,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1993,
   "extensions": [],
   "inDanger": true,
@@ -16582,6 +17472,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1992,
   "extensions": [],
   "inDanger": false,
@@ -17589,6 +18487,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1993,
   "extensions": [],
   "inDanger": false,
@@ -17782,6 +18688,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1993,
   "extensions": [],
   "inDanger": false,
@@ -17820,6 +18734,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1997,
   "extensions": [],
   "inDanger": false,
@@ -17900,6 +18822,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1993,
   "extensions": [
    2015
@@ -18180,14 +19110,14 @@
   "lng": 29.692,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bwindi.JPG/500px-Bwindi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bwindi.JPG/1920px-Bwindi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bwindi.JPG",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 2272,
-    "h": 1704,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bwindi_Impenetrable_National_Park_10.jpg/500px-Bwindi_Impenetrable_National_Park_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bwindi_Impenetrable_National_Park_10.jpg/1920px-Bwindi_Impenetrable_National_Park_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_10.jpg",
+    "author": "Thomas Fuhrmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 5760,
+    "h": 3840,
     "fit": "cover"
    }
   ],
@@ -18260,14 +19190,14 @@
   "lng": -6.35886,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Wetlands_in_Donana.jpg/500px-Wetlands_in_Donana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Wetlands_in_Donana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wetlands_in_Donana.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1752,
-    "h": 1168,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vista_de_las_marismas_del_Parque_Do%C3%B1ana.jpg/500px-Vista_de_las_marismas_del_Parque_Do%C3%B1ana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Vista_de_las_marismas_del_Parque_Do%C3%B1ana.jpg/1920px-Vista_de_las_marismas_del_Parque_Do%C3%B1ana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_las_marismas_del_Parque_Do%C3%B1ana.jpg",
+    "author": "Gabriela Coronado Hernández",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 4512,
+    "h": 3000,
     "fit": "cover"
    }
   ],
@@ -18874,6 +19804,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1994,
   "extensions": [],
   "inDanger": false,
@@ -18914,6 +19852,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1994,
   "extensions": [],
   "inDanger": false,
@@ -18953,6 +19899,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1994,
   "extensions": [
    2000,
@@ -19701,6 +20655,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [
    2017
@@ -19770,8 +20732,8 @@
  {
   "id": 731,
   "nameEn": "Hanseatic Town of Visby",
-  "nameJa": "Hanseatic Town of Visby",
-  "nameJaSource": null,
+  "nameJa": "ハンザ同盟都市ヴィスビュー",
+  "nameJaSource": "claude",
   "countries": [
    "SE"
   ],
@@ -19861,6 +20823,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1995,
   "extensions": [
    1999
@@ -19979,6 +20949,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1995,
   "extensions": [],
   "inDanger": false,
@@ -20600,6 +21578,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -20680,6 +21666,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2003,
   "extensions": [],
   "inDanger": false,
@@ -20997,6 +21991,13 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21159,6 +22160,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21200,6 +22209,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21280,6 +22297,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21319,6 +22344,14 @@
    "vi",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21472,6 +22505,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21512,6 +22553,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1996,
   "extensions": [],
   "inDanger": false,
@@ -21900,6 +22949,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1997,
   "extensions": [],
   "inDanger": false,
@@ -22178,6 +23235,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1997,
   "extensions": [],
   "inDanger": false,
@@ -22891,6 +23956,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
@@ -23288,6 +24361,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1997,
   "extensions": [],
   "inDanger": false,
@@ -23520,6 +24601,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
@@ -23640,6 +24729,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
@@ -24264,11 +25361,27 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
-  "lat": null,
-  "lng": null,
+  "lat": 43.60849,
+  "lng": 1.44213,
+  "locationNote": {
+   "name": "サン＝セルナン大聖堂（トゥールーズ）",
+   "basis": "UNESCOの本文が巡礼路を示す大きな聖堂の例として名前を挙げる構成資産（868-045）。位置はWikidataによる",
+   "sources": [
+    "https://whc.unesco.org/en/list/868",
+    "https://www.wikidata.org/wiki/Q1010268"
+   ]
+  },
   "photos": [
    {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cath%C3%A9drale_Le_Puy-en-Velay.JPEG/500px-Cath%C3%A9drale_Le_Puy-en-Velay.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -24305,6 +25418,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
@@ -24535,6 +25656,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1998,
   "extensions": [],
   "inDanger": false,
@@ -24542,15 +25671,15 @@
   "lng": -3.36806,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Universidad_de_Alcala.jpg/500px-Universidad_de_Alcala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Universidad_de_Alcala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Universidad_de_Alcala.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 800,
-    "h": 500,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/University_of_Alcal%C3%A1%2C_Alcal%C3%A1_de_Henares.jpg/500px-University_of_Alcal%C3%A1%2C_Alcal%C3%A1_de_Henares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/University_of_Alcal%C3%A1%2C_Alcal%C3%A1_de_Henares.jpg/1920px-University_of_Alcal%C3%A1%2C_Alcal%C3%A1_de_Henares.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:University_of_Alcal%C3%A1,_Alcal%C3%A1_de_Henares.jpg",
+    "author": "NekroixCH",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 4624,
+    "h": 3468,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -25116,6 +26245,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -25586,6 +26723,14 @@
    "vii",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -25666,6 +26811,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -25748,6 +26901,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [
    2005
@@ -25789,6 +26950,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -25945,6 +27114,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2026,
   "extensions": [],
   "inDanger": false,
@@ -26337,6 +27514,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -26455,6 +27640,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -26494,6 +27687,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 1999,
   "extensions": [],
   "inDanger": false,
@@ -26654,6 +27855,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -26770,6 +27979,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -26854,6 +28071,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2002,
   "extensions": [],
   "inDanger": false,
@@ -27356,6 +28581,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -27434,6 +28667,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -27666,6 +28907,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -28016,6 +29265,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -28137,15 +29394,15 @@
   "lng": -64.10619,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/AltaGracia.jpg/500px-AltaGracia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/AltaGracia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:AltaGracia.jpg",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 784,
-    "h": 513,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Altagracia-ChurchFromNorth.jpg/500px-Altagracia-ChurchFromNorth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Altagracia-ChurchFromNorth.jpg/1920px-Altagracia-ChurchFromNorth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Altagracia-ChurchFromNorth.jpg",
+    "author": "Heretiq",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 2048,
+    "h": 1536,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -28170,6 +29427,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -28297,14 +29562,14 @@
   "lng": -33.81967,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fernando_de_Noronha_-_dois_Irm%C3%A3os_-_praia_do_sancho.jpg/500px-Fernando_de_Noronha_-_dois_Irm%C3%A3os_-_praia_do_sancho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fernando_de_Noronha_-_dois_Irm%C3%A3os_-_praia_do_sancho.jpg/1920px-Fernando_de_Noronha_-_dois_Irm%C3%A3os_-_praia_do_sancho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fernando_de_Noronha_-_dois_Irm%C3%A3os_-_praia_do_sancho.jpg",
-    "author": "作者の記載なし",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fernando_de_Noronha_-_PE_-_Dois_Irm%C3%A3os.jpg/500px-Fernando_de_Noronha_-_PE_-_Dois_Irm%C3%A3os.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Fernando_de_Noronha_-_PE_-_Dois_Irm%C3%A3os.jpg/1920px-Fernando_de_Noronha_-_PE_-_Dois_Irm%C3%A3os.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fernando_de_Noronha_-_PE_-_Dois_Irm%C3%A3os.jpg",
+    "author": "CCINTRA",
     "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 2272,
-    "h": 1704,
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "w": 5937,
+    "h": 3958,
     "fit": "cover"
    }
   ],
@@ -28329,6 +29594,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [],
   "inDanger": false,
@@ -28449,6 +29722,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2000,
   "extensions": [
    2003,
@@ -28962,6 +30243,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2015,
   "extensions": [],
   "inDanger": false,
@@ -29001,6 +30290,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29042,6 +30339,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29163,6 +30468,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29201,6 +30514,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -29363,14 +30684,14 @@
   "lng": -1.48806,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arkwright_Masson_Mills.jpg/500px-Arkwright_Masson_Mills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Arkwright_Masson_Mills.jpg/1920px-Arkwright_Masson_Mills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Arkwright_Masson_Mills.jpg",
-    "author": "作者の記載なし",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Darley_Abbey_-_West_Mill_%5E_the_River_Derwent_-_geograph.org.uk_-_6937267.jpg/500px-Darley_Abbey_-_West_Mill_%5E_the_River_Derwent_-_geograph.org.uk_-_6937267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Darley_Abbey_-_West_Mill_%5E_the_River_Derwent_-_geograph.org.uk_-_6937267.jpg/1920px-Darley_Abbey_-_West_Mill_%5E_the_River_Derwent_-_geograph.org.uk_-_6937267.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Darley_Abbey_-_West_Mill_%5E_the_River_Derwent_-_geograph.org.uk_-_6937267.jpg",
+    "author": "Colin Park",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "w": 3840,
-    "h": 2160,
+    "w": 5184,
+    "h": 2912,
     "fit": "contain"
    }
   ],
@@ -29437,6 +30758,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29597,6 +30926,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29833,6 +31170,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29873,6 +31218,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2001,
   "extensions": [],
   "inDanger": false,
@@ -29915,6 +31268,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2002,
   "extensions": [],
   "inDanger": false,
@@ -30273,6 +31634,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2003,
   "extensions": [],
   "inDanger": false,
@@ -30351,6 +31720,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2003,
   "extensions": [],
   "inDanger": false,
@@ -30589,6 +31966,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -30710,6 +32095,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -30827,6 +32220,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -30907,6 +32308,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -30948,6 +32357,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -31148,6 +32565,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -31189,6 +32614,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -31348,6 +32781,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2006,
   "extensions": [],
   "inDanger": false,
@@ -31505,6 +32946,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -31544,6 +32993,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2011,
   "extensions": [],
   "inDanger": false,
@@ -31995,6 +33452,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [
    2023
@@ -32077,6 +33542,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -32270,6 +33743,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2004,
   "extensions": [],
   "inDanger": false,
@@ -32472,15 +33953,15 @@
   "lng": -61.07036,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Pitonpair.JPG/500px-Pitonpair.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pitonpair.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pitonpair.JPG",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-    "w": 1600,
-    "h": 1200,
-    "fit": "cover"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pitons-aerial.jpg/500px-Pitons-aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pitons-aerial.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pitons-aerial.jpg",
+    "author": "Caribbeandy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "w": 1397,
+    "h": 931,
+    "fit": "contain"
    }
   ],
   "links": {
@@ -32857,6 +34338,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2006,
   "extensions": [],
   "inDanger": false,
@@ -32898,6 +34387,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -32985,6 +34482,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -33184,6 +34689,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -33263,6 +34776,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -33342,6 +34863,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2005,
   "extensions": [],
   "inDanger": false,
@@ -33380,6 +34909,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -33426,14 +34963,14 @@
   "lng": -80.45218,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jagua_5843.JPG/500px-Jagua_5843.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Jagua_5843.JPG/1920px-Jagua_5843.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Jagua_5843.JPG",
-    "author": "作者の記載なし",
-    "license": "CC BY-SA 2.5",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-    "w": 2304,
-    "h": 1728,
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Cienfuegos_Jose_Marti.JPG/500px-Cienfuegos_Jose_Marti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cienfuegos_Jose_Marti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cienfuegos_Jose_Marti.JPG",
+    "author": "Dieter Mueller, dino1948",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "w": 1822,
+    "h": 1456,
     "fit": "cover"
    }
   ],
@@ -33577,6 +35114,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2006,
   "extensions": [],
   "inDanger": false,
@@ -33846,6 +35391,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2008,
   "extensions": [],
   "inDanger": false,
@@ -34115,6 +35668,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2006,
   "extensions": [],
   "inDanger": false,
@@ -34192,6 +35753,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2009,
   "extensions": [],
   "inDanger": false,
@@ -34232,6 +35801,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2008,
   "extensions": [],
   "inDanger": false,
@@ -34937,6 +36514,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2008,
   "extensions": [],
   "inDanger": false,
@@ -35015,6 +36600,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2008,
   "extensions": [],
   "inDanger": false,
@@ -35477,6 +37070,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2011,
   "extensions": [],
   "inDanger": false,
@@ -35557,6 +37158,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2009,
   "extensions": [],
   "inDanger": false,
@@ -35597,6 +37206,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2008,
   "extensions": [],
   "inDanger": false,
@@ -36098,6 +37715,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -36137,6 +37762,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -36215,6 +37848,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2009,
   "extensions": [],
   "inDanger": false,
@@ -36453,6 +38094,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2011,
   "extensions": [],
   "inDanger": false,
@@ -36493,6 +38142,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2009,
   "extensions": [],
   "inDanger": false,
@@ -36539,6 +38196,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": false,
@@ -36697,6 +38362,14 @@
    "ix",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -36736,6 +38409,13 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -36776,6 +38456,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -36893,6 +38581,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2011,
   "extensions": [],
   "inDanger": false,
@@ -37086,6 +38782,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2010,
   "extensions": [],
   "inDanger": false,
@@ -37476,6 +39180,14 @@
    "vi",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2015,
   "extensions": [],
   "inDanger": false,
@@ -37592,6 +39304,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -37630,6 +39350,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -38023,6 +39751,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2011,
   "extensions": [],
   "inDanger": false,
@@ -38061,6 +39797,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2023,
   "extensions": [],
   "inDanger": false,
@@ -38340,6 +40084,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2013,
   "extensions": [],
   "inDanger": false,
@@ -38419,6 +40171,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -38843,6 +40603,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -38960,6 +40728,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -39194,6 +40970,14 @@
    "vi",
    "ix"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2018,
   "extensions": [],
   "inDanger": false,
@@ -39270,6 +41054,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2013,
   "extensions": [],
   "inDanger": false,
@@ -39659,6 +41451,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2012,
   "extensions": [],
   "inDanger": false,
@@ -39889,6 +41689,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2015,
   "extensions": [],
   "inDanger": false,
@@ -39971,6 +41779,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -40012,6 +41828,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -40089,6 +41913,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2015,
   "extensions": [],
   "inDanger": false,
@@ -40288,6 +42120,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -40447,6 +42287,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -40492,6 +42340,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2014,
   "extensions": [],
   "inDanger": false,
@@ -40647,6 +42503,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2015,
   "extensions": [],
   "inDanger": false,
@@ -41850,6 +43714,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": false,
@@ -41891,6 +43763,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": true,
@@ -41932,6 +43812,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": false,
@@ -42086,6 +43974,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": false,
@@ -42242,6 +44138,14 @@
    "vii",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2016,
   "extensions": [],
   "inDanger": false,
@@ -42362,6 +44266,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -42593,6 +44505,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -42633,6 +44553,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -43096,6 +45024,14 @@
    "v",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -43134,6 +45070,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": false,
@@ -43709,6 +45653,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2017,
   "extensions": [],
   "inDanger": true,
@@ -43750,11 +45702,27 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2023,
   "extensions": [],
   "inDanger": false,
-  "lat": null,
-  "lng": null,
+  "lat": 50.05056,
+  "lng": 2.68583,
+  "locationNote": {
+   "name": "ティプヴァル記念碑（フランス、ソンム県）",
+   "basis": "英語版・フランス語版Wikipediaの構成資産一覧にある、英連邦の行方不明者の記念碑。139か所のうち代表として1か所を選んだ。位置は英語版Wikipediaの記事による",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Funerary_and_memory_sites_of_the_First_World_War_(Western_Front)",
+    "https://en.wikipedia.org/wiki/Thiepval_Memorial"
+   ]
+  },
   "photos": [
    {
     "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Cimetiere_militaire_Montauville.JPG/500px-Cimetiere_militaire_Montauville.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -44208,6 +46176,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2026,
   "extensions": [],
   "inDanger": false,
@@ -44362,6 +46338,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2023,
   "extensions": [],
   "inDanger": false,
@@ -44369,15 +46353,15 @@
   "lng": 30.09367,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg/500px-Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg/1920px-Rwanda_genocide_memorial%2C_St_John%27s_Gardens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rwanda_genocide_memorial,_St_John%27s_Gardens.jpg",
-    "author": "Rodhullandemu",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "w": 4512,
-    "h": 3324,
-    "fit": "contain"
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bisesero_Genocide_Memorial_-_Near_Karongi-Kibuye_-_Western_Rwanda.jpg/500px-Bisesero_Genocide_Memorial_-_Near_Karongi-Kibuye_-_Western_Rwanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bisesero_Genocide_Memorial_-_Near_Karongi-Kibuye_-_Western_Rwanda.jpg/1920px-Bisesero_Genocide_Memorial_-_Near_Karongi-Kibuye_-_Western_Rwanda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bisesero_Genocide_Memorial_-_Near_Karongi-Kibuye_-_Western_Rwanda.jpg",
+    "author": "Adam Jones, Ph.D.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "w": 3648,
+    "h": 2736,
+    "fit": "cover"
    }
   ],
   "links": {
@@ -44438,6 +46422,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2019,
   "extensions": [],
   "inDanger": false,
@@ -44672,6 +46664,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2019,
   "extensions": [],
   "inDanger": false,
@@ -44711,6 +46711,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -44826,6 +46834,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2019,
   "extensions": [],
   "inDanger": false,
@@ -44943,6 +46959,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2019,
   "extensions": [],
   "inDanger": false,
@@ -45300,6 +47324,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2021,
   "extensions": [],
   "inDanger": false,
@@ -45833,6 +47865,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2021,
   "extensions": [],
   "inDanger": false,
@@ -46900,6 +48940,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2024,
   "extensions": [],
   "inDanger": false,
@@ -47011,6 +49059,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2023,
   "extensions": [],
   "inDanger": false,
@@ -47694,6 +49750,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -47772,6 +49836,14 @@
    "ix",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2024,
   "extensions": [],
   "inDanger": false,
@@ -47812,6 +49884,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2024,
   "extensions": [],
   "inDanger": false,
@@ -48156,6 +50236,13 @@
    "vi",
    "x"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2026,
   "extensions": [],
   "inDanger": false,
@@ -48568,6 +50655,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -48608,6 +50703,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -48759,6 +50862,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -49060,6 +51171,14 @@
   "criteria": [
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2025,
   "extensions": [],
   "inDanger": false,
@@ -49067,14 +51186,14 @@
   "lng": 104.91758,
   "photos": [
    {
-    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Buddhist_Stupa_at_Choeung_Ek_killing_fields%2C_Cambodia.JPG/500px-Buddhist_Stupa_at_Choeung_Ek_killing_fields%2C_Cambodia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Buddhist_Stupa_at_Choeung_Ek_killing_fields%2C_Cambodia.JPG/1920px-Buddhist_Stupa_at_Choeung_Ek_killing_fields%2C_Cambodia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Buddhist_Stupa_at_Choeung_Ek_killing_fields,_Cambodia.JPG",
-    "author": "Timgray200",
+    "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG/500px-Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "largeUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG/1920px-Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuol_Sleng_-_S21_-_Phnom_Penh_-_01.JPG",
+    "author": "Adam Jones Adam63",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "w": 3648,
-    "h": 2432,
+    "w": 3072,
+    "h": 2304,
     "fit": "cover"
    }
   ],
@@ -49099,6 +51218,14 @@
    "iii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2024,
   "extensions": [],
   "inDanger": true,
@@ -49436,6 +51563,14 @@
    "ii",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2026,
   "extensions": [],
   "inDanger": false,
@@ -49514,6 +51649,14 @@
    "iv",
    "vi"
   ],
+  "criteriaAdded": {
+   "criterion": "vi",
+   "basis": [
+    "unesco-text",
+    "wikidata",
+    "jawiki"
+   ]
+  },
   "yearInscribed": 2026,
   "extensions": [],
   "inDanger": false,

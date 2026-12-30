@@ -22,7 +22,7 @@ export async function cached(name, url, params) {
     if (res.ok) {
       const json = await res.json();
       if (!json.error) { writeJson(file, json); await sleep(700); return json; }
-      if (json.error.code !== "maxlag" || attempt >= 5) throw new Error(`${name}: ${JSON.stringify(json.error)}`);
+      if (!/maxlag|too-busy|ratelimited/.test(json.error.code) || attempt >= 5) throw new Error(`${name}: ${JSON.stringify(json.error)}`);
     } else if (![429, 500, 502, 503, 504].includes(res.status) || attempt >= 5) {
       throw new Error(`${name}: HTTP ${res.status}`);
     }

@@ -1,4 +1,8 @@
 {
+  "9": {
+    "photo": "Simienské hory.jpg",
+    "ok": true
+  },
   "13": {
     "photo": "Excavation site at Melka Kunture Prehistoric Site, roughly 800,000 years before the present (4) (29020240512).jpg",
     "ok": true,
@@ -23,19 +27,43 @@
     "ok": true,
     "fit": "contain"
   },
+  "260": {
+    "photo": "Sangay2.jpg",
+    "ok": true
+  },
   "262": {
     "ok": true,
     "fit": "contain",
     "focus": "93% 40%"
   },
+  "327": {
+    "photo": "Qusayr Amra.jpg",
+    "ok": true
+  },
   "340": {
     "ok": true,
     "fit": "contain"
+  },
+  "354": {
+    "photo": "Still water 39.jpg",
+    "ok": true
+  },
+  "359": {
+    "photo": "Thomb-Sveshtari-2.jpg",
+    "ok": true
+  },
+  "417": {
+    "photo": "Ibiza (21476323424).jpg",
+    "ok": true
   },
   "449": {
     "ok": true,
     "fit": "contain",
     "focus": "68% 58%"
+  },
+  "454": {
+    "photo": "Der Berg Athos.jpg",
+    "ok": true
   },
   "548": {
     "photo": "Cataratas del Breo.jpg",
@@ -75,12 +103,28 @@
     "fit": "cover",
     "focus": "70% 35%"
   },
+  "682": {
+    "photo": "Bwindi Impenetrable National Park 10.jpg",
+    "ok": true
+  },
+  "685": {
+    "photo": "Vista de las marismas del Parque Doñana.jpg",
+    "ok": true
+  },
   "711": {
     "ok": true,
     "fit": "cover"
   },
+  "731": {
+    "nameJa": "ハンザ同盟都市ヴィスビュー",
+    "nameJaSource": "claude"
+  },
   "774": {
     "photo": "Sapmi Lappland.jpg",
+    "ok": true
+  },
+  "876": {
+    "photo": "University of Alcalá, Alcalá de Henares.jpg",
     "ok": true
   },
   "886": {
@@ -90,8 +134,28 @@
   "887": {
     "ok": true
   },
+  "995": {
+    "photo": "Altagracia-ChurchFromNorth.jpg",
+    "ok": true
+  },
+  "1000": {
+    "photo": "Fernando de Noronha - PE - Dois Irmãos.jpg",
+    "ok": true
+  },
+  "1030": {
+    "photo": "Darley Abbey - West Mill ^ the River Derwent - geograph.org.uk - 6937267.jpg",
+    "ok": true
+  },
   "1115": {
     "photo": "Arrecife de Numea1.jpg",
+    "ok": true
+  },
+  "1161": {
+    "photo": "Pitons-aerial.jpg",
+    "ok": true
+  },
+  "1202": {
+    "photo": "Cienfuegos Jose Marti.JPG",
     "ok": true
   },
   "1231": {
@@ -141,9 +205,8 @@
     "ok": true
   },
   "1586": {
-    "photo": "Rwanda genocide memorial, St John's Gardens.jpg",
-    "ok": true,
-    "fit": "contain"
+    "photo": "Bisesero Genocide Memorial - Near Karongi-Kibuye - Western Rwanda.jpg",
+    "ok": true
   },
   "1602": {
     "ok": true
@@ -164,6 +227,10 @@
     "focus": "54% 51%"
   },
   "1734": {
+    "ok": true
+  },
+  "1748": {
+    "photo": "Tuol Sleng - S21 - Phnom Penh - 01.JPG",
     "ok": true
   },
   "1759": {
