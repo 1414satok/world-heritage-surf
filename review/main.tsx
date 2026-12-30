@@ -7,13 +7,13 @@ import "./review.css";
 type P = { thumbUrl: string; largeUrl: string; pageUrl: string; author: string; license: string; licenseUrl?: string };
 type Site = { id: number; nameJa: string; nameEn: string; countries: string[]; category: string; photos: (P & { w: number; h: number; fit: Fit; focus?: string })[] };
 type Cand = { file: string; missing?: boolean; flags: string[]; w: number; h: number; sources: string[]; photo: P; desc: string };
-type Entry = { id: number; reasons: string[]; concern?: string; picked: string | null; candidates: Cand[] };
+type Entry = { id: number; reasons: string[]; concern?: string; cleared?: boolean; picked: string | null; candidates: Cand[] };
 type Override = { photo?: string | null; fit?: Fit; focus?: string; ok?: boolean; nameJa?: string };
 type State = { sites: Site[]; review: Entry[]; overrides: Record<string, Override> };
 
 const REASON: Record<string, string> = {
-  none: "写真なし", map: "地図・衛星写真らしい", logo: "ロゴ・紋章らしい", plaque: "銘板・看板らしい", old: "古い図版らしい",
-  look: "目で見て気になる", lowres: "低解像度", shape: "極端に細長い", license: "ライセンス不明", filetype: "形式が特殊", close: "候補で迷った", author: "作者の記載なし",
+  none: "写真なし", look: "目で見て気になる", map: "地図・衛星写真らしい", logo: "ロゴ・紋章らしい", plaque: "銘板・看板らしい", old: "古い図版らしい",
+  lowres: "低解像度", shape: "極端に細長い", license: "ライセンス不明", filetype: "形式が特殊", close: "候補で迷った", author: "作者の記載なし",
 };
 const ORDER = Object.keys(REASON);
 const rank = (e: Entry) => Math.min(...e.reasons.map((r) => ORDER.indexOf(r)), 99);
@@ -34,7 +34,7 @@ function App({ first }: { first: State }) {
   const counts = ORDER.map((r) => [r, flagged.filter((e) => e.reasons.includes(r)).length] as const).filter(([, n]) => n);
   const list = useMemo(() => {
     const base = filter === "todo" ? flagged.filter((e) => !done(e)) : filter === "done" ? st.review.filter(done)
-      : filter === "all" ? [...flagged, ...st.review.filter((e) => !e.reasons.length)] : flagged.filter((e) => e.reasons.includes(filter));
+      : filter === "cleared" ? st.review.filter((e) => e.cleared) : filter === "all" ? [...flagged, ...st.review.filter((e) => !e.reasons.length)] : flagged.filter((e) => e.reasons.includes(filter));
     const t = q.trim().toLowerCase();
     return t ? base.filter((e) => { const s = sites.get(e.id)!; return `${s.id} ${s.nameJa} ${s.nameEn}`.toLowerCase().includes(t); }) : base;
   }, [st, filter, q]);
@@ -58,11 +58,12 @@ function App({ first }: { first: State }) {
     <>
       <header>
         <h1>写真の確認</h1>
-        <p>先に見てほしいもの {flagged.length}件のうち、残り {flagged.filter((e) => !done(e)).length}件。ほかの{st.review.length - flagged.length}件は見なくても大丈夫です。</p>
+        <p>先に見てほしいもの {flagged.length}件のうち、残り {flagged.filter((e) => !done(e)).length}件。ほかの{st.review.length - flagged.length}件は、縮小画像で一度確かめてあります。</p>
         <div className="filters">
           <button aria-pressed={filter === "todo"} onClick={() => pick("todo")}>残り</button>
           {counts.map(([r, n]) => <button key={r} aria-pressed={filter === r} onClick={() => pick(r)}>{REASON[r]} {n}</button>)}
           <button aria-pressed={filter === "done"} onClick={() => pick("done")}>確認済み {st.review.filter(done).length}</button>
+          <button aria-pressed={filter === "cleared"} onClick={() => pick("cleared")}>候補は複数、見た目は問題なし {st.review.filter((e) => e.cleared).length}</button>
           <button aria-pressed={filter === "all"} onClick={() => pick("all")}>全件</button>
           <input type="search" placeholder="名前かIDで探す" value={q} onChange={(e) => { setQ(e.target.value); setLimit(60); }} />
         </div>
@@ -74,7 +75,7 @@ function App({ first }: { first: State }) {
             <button className="card" key={e.id} onClick={() => { setError(""); setOpen(e.id); }}>
               <div className="frame">{p ? <Photo src={p.thumbUrl} alt="" fit={p.fit} focus={p.focus} /> : <span>写真なし</span>}</div>
               <b>{s.nameJa}</b>
-              <small>{done(e) ? "確認済み" : e.concern ?? e.reasons.map((r) => REASON[r]).join("、")}</small>
+              <small>{done(e) ? "確認済み" : [e.concern, ...e.reasons.filter((r) => r !== "look").map((r) => REASON[r])].filter(Boolean).join("、")}</small>
             </button>); })}
         </div>
         {list.length > limit && <button className="more" onClick={() => setLimit(limit + 60)}>続きを表示（残り{list.length - limit}件）</button>}

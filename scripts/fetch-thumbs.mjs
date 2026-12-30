@@ -18,5 +18,7 @@ async function worker() {
     await new Promise((r) => setTimeout(r, 150));
   }
 }
-await Promise.all([worker(), worker()]);
-console.log({ ok, bad });
+if (import.meta.filename === process.argv[1]) {
+  await Promise.all([worker(), worker()]);
+  console.log({ ok, bad });
+}

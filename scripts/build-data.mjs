@@ -6,8 +6,8 @@ import { autoFit } from "../src/photoFit.ts";
 import { candidates, imageInfo } from "./fetch-photos.mjs";
 
 const overrides = existsSync("data/overrides.json") ? readJson("data/overrides.json") : {};
-// 目で見て付けた印。{ "ID": "理由" }、ok は見て問題がなかったID
-const seen_ = existsSync("data/photo-notes.json") ? readJson("data/photo-notes.json") : { looked: false, concerns: {} };
+// 選んだ写真を目で見た結果（差し替え、気になる点、見た写真）
+const notes = existsSync("data/photo-notes.json") ? readJson("data/photo-notes.json") : { picks: {}, concerns: {}, looked: {} };
 const ORDER = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"];
 const text = (h = "") => h.replace(/<(style|script)[\s\S]*?<\/\1>/g, "").replace(/<[^>]*>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"')
   .replace(/&#0?39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;|&#160;/g, " ").replace(/\s+/g, " ").trim();
@@ -69,16 +69,17 @@ for (const s of unesco) {
   }
   const list = [...seen.values()].map((x) => ({ ...x, score: score(x) })).sort((a, b) => b.score - a.score);
   const usable = list.filter((x) => !x.missing && !x.flags.includes("license"));
-  let pick = usable[0], custom;
+  let pick = usable.find((x) => x.file === notes.picks[s.id]) ?? usable[0], custom;
   if (o.photo === null) pick = undefined;
   else if (o.photo) { pick = list.find((x) => x.file === o.photo) ?? (custom = { ...inspect(o.photo, extraInfo.get(o.photo)), sources: ["本人"], score: 0 }); if (custom) list.unshift(custom); if (pick.missing || pick.flags.includes("license")) pick = undefined; }
   const reasons = pick ? pick.flags.filter((f) => f !== "missing") : ["none"];
   // 迷い: 1位の根拠が1つだけで、2位との差が小さい
-  if (pick && !o.photo && usable[1] && pick.sources.length < 2 && pick.score - usable[1].score < 10) reasons.push("close");
-  // 目視で問題がなければ「迷い」は外す。写真が替わったら見直しになる
-  const looked = seen_.looked?.[s.id] === pick?.file;
-  if (looked && reasons.includes("close")) reasons.splice(reasons.indexOf("close"), 1);
-  if (looked && seen_.concerns[s.id]) reasons.push("look");
+  const close = !!pick && !o.photo && pick === usable[0] && !!usable[1] && pick.sources.length < 2 && pick.score - usable[1].score < 10;
+  const looked = !!pick && notes.looked[s.id] === pick.file, concern = looked ? notes.concerns[s.id] : undefined;
+  if (concern) reasons.push("look");
+  if (looked && !/地図|衛星|版画/.test(concern ?? "")) { // 目で見て問題がなければ、ファイル名などからの推測は取り消す
+    for (const f of ["map", "logo", "plaque", "old"]) if (reasons.includes(f)) reasons.splice(reasons.indexOf(f), 1);
+  } else if (close) reasons.push("close");
   const nameJa = o.nameJa ?? jw?.names[0] ?? it.ja;
   const years = (s.secondary_dates ?? "").match(/\d{4}/g)?.map(Number) ?? [], year = Number(s.date_inscribed);
   const photo = pick && { ...pick.photo, w: pick.w, h: pick.h, fit: o.fit ?? autoFit(pick.w, pick.h), focus: o.focus };
@@ -90,7 +91,7 @@ for (const s of unesco) {
     lat: loc?.lat ?? null, lng: loc?.lng ?? null, photos: photo ? [photo] : [],
     links: { unesco: `https://whc.unesco.org/en/list/${s.id}`, ...(it.jaArticle ? { wikipediaJa: `https://ja.wikipedia.org/wiki/${encodeURIComponent(it.jaArticle)}` } : {}) },
     eras: [], themes: [] });
-  review.push({ id: s.id, viVotes: c.viVotes, reasons, concern: looked ? seen_.concerns[s.id] : undefined, picked: pick?.file ?? null, candidates: list.slice(0, 8) });
+  review.push({ id: s.id, viVotes: c.viVotes, reasons, concern, cleared: close && !reasons.length, picked: pick?.file ?? null, candidates: list.slice(0, 8) });
 }
 sites.sort((a, b) => a.id - b.id); review.sort((a, b) => a.id - b.id);
 writeJson("data/sites.json", sites, 1); writeJson("data/build/review.json", review);

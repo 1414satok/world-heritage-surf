@@ -32,13 +32,18 @@
 - `npm run build` 型検査と本番ビルド
 - `npm run typecheck` 型検査だけ
 - `node scripts/fetch-samples.mjs` → `node scripts/build-mock-data.mjs` 見本のデータを作り直す
-- `npm run check:data` データ検証。未作成（手順3〜4で作る）
+- `npm run build:data` 保存済みの元データと `data/overrides.json` から `data/sites.json` を作り直す（足りない分だけ取得する）
+- `npm run check:data` データ検証
+- 写真の確認ページ: `npm run dev` のあと末尾に `review/`。保存先は `data/overrides.json`
 
 ## フォルダ構成
 
 - `src/` アプリ本体（Vite + React + TypeScript）
 - `mock/` 見た目の2案。本番ビルドには入らない
 - `scripts/` データの取得と変換
+- `review/` 写真の確認ページ。開発中だけ使う
+- `data/sites.json` 全件のデータ（生成物。手で直さず、`data/overrides.json` を直す）
+- `data/photo-notes.json` 写真を目で見た結果
 - `data/raw/` 取得した元データ。Git管理外
 - `data/LICENSE.md` 公開データのライセンス（コードとは別）
 - `docs/` 仕様、計画、出典の記録（[docs/sources.md](docs/sources.md)）

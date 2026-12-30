@@ -19,18 +19,28 @@
 
 - 1,273件。`id_no` の重複なし。国コードは173種類
 - 登録年が2026年のものは25件。最新の委員会の分が入っている
-- 値が空の件数: `iso_codes` 1、`coordinates` 2、`criteria_txt` 17、`short_description_en` 1。手順3で中身を見て扱いを決める（勝手に補わない）
+- 値が空の件数: `iso_codes` 1、`coordinates` 2、`criteria_txt` 17、`short_description_en` 1。下の「欠けと扱い」を参照
 - 日本語の項目はない（英、仏、西、露、アラビア、中国語）
 - 写真と動画のURL（`main_image_url`、`images_urls`、`main_video_url`、`videos_urls`）が含まれるが、**使わない**
 
 使う見込みの列: `id_no`、`name_en`、`states_names`、`iso_codes`、`region`、`category`、`criteria_txt`、`date_inscribed`、`secondary_dates`、`danger`、`danger_list`、`geo_point_2d`、`coordinates`、`components_list`。解説を書くときの資料: `short_description_en`、`justification_en`。
 
+### 欠けと扱い
+
+- **登録基準(vi)が全件で抜けている。** `criteria_txt` と `cultural_criteria` のどちらにも1件もない。(vi)だけで登録された17件は空欄になっている
+  - UNESCOの本文（`justification_en`）、Wikidata（P2614）、日本語版Wikipediaの一覧を照合した。258件は3つとも一致。1328は本文とWikidata、148、190、200、201、421、450、770、1719はWikidataと日本語版の一覧が一致。この267件に(vi)を加えた
+  - 日本語版の一覧だけに(vi)がある3件（1398、1511、1714）には加えていない
+- (vi)以外の登録基準は、UNESCOの列をそのまま使う。日本語版の一覧と食い違うものが14件ある（250、494、1130、1187、1194、1202、1328、1398、1422、1452、1477、1523、1545、1714）。解説を書くときに確かめる
+- `iso_codes` が空: 148。`coordinates` が空: 868、1567。`short_description_en` が空: 1809。補っていない
+- `geo_point_2d` は構成資産の平均の位置なので、最も近い実在の地点に置き換えた
+
 ## Wikimedia
 
-User-Agentは `world-heritage-surf/0.1 (+https://github.com/1414satok)`。2026-12-30に見本用の数件だけ取得した。全件の取得は手順4で行う。
+User-Agentは `world-heritage-surf/0.1 (+https://github.com/1414satok)`。2026-12-30に全件を取得した。
 
 | 出典 | 使い方 | ライセンス |
 |---|---|---|
 | Wikidata（SPARQL、P757で結合） | 日本語名、記事へのリンク、代表画像の候補 | CC0 |
-| 日本語版Wikipedia（公式API） | 解説を書くときの資料。文は写さない | CC BY-SA 4.0 |
+| 日本語版Wikipedia（公式API） | 地域別の「世界遺産の一覧」から日本語名、写真の候補、登録基準の照合。記事は解説を書くときの資料とし、文は写さない | CC BY-SA 4.0 |
+| 英語版Wikipedia（公式API） | 記事の代表画像（写真の候補） | CC BY-SA 4.0 |
 | Wikimedia Commons（imageinfo / extmetadata） | 写真のURL、作者、ライセンス | 1枚ごとに異なる |
